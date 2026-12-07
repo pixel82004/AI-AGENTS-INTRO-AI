@@ -1,0 +1,23 @@
+{
+  "export_snapshot": 49,
+  "papers": 7,
+  "models": 17,
+  "other_six_instance_tables_rows": 0,
+  "holdout_instance_citations": 0,
+  "bundle_files": 163,
+  "official_export_files": 18,
+  "media_payloads": 17,
+  "supplied_validation_errors": 0,
+  "supplied_validation_warnings": 0,
+  "supplied_grounding_errors": 0,
+  "supplied_grounding_warnings": 0,
+  "saved_focused_tests": {
+    "tests": 66,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fresh_full_suite_at_publication": false,
+  "submission2_success_claim": false,
+  "complete_papers": 0
+}

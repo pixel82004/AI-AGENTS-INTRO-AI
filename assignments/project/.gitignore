@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+lake/
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+evidence/
+candidate-runs/
+*.sqlite-*
+*.sqlite3-*
