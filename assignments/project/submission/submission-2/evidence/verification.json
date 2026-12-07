@@ -1,0 +1,165 @@
+{
+  "status": "partial_update_verified",
+  "complete": false,
+  "semantic_review_pending": true,
+  "baseline_commit": "cba3cbd997689789073df6ca694da86c43041c8d",
+  "baseline_snapshot": 59,
+  "model_requests": 20,
+  "process_pid": 13336,
+  "other_active_project_processes": 0,
+  "pdf": {
+    "path": "C:\\Users\\clane\\Downloads\\2510.13626v3.pdf",
+    "sha256": "661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7",
+    "bytes": 6947607,
+    "pages": 32,
+    "parseable": true,
+    "metadata_title_nonempty": true
+  },
+  "before_snapshot": 59,
+  "ingestion": {
+    "status": "partial",
+    "complete": false,
+    "accepted_facts": 10,
+    "extracted_facts": 12,
+    "written_rows": 9,
+    "counts": {
+      "papers": 8,
+      "models": 25,
+      "datasets": 0,
+      "trained_on": 0,
+      "results": 0,
+      "contested": 0,
+      "analyses": 10,
+      "computations": 0
+    },
+    "validation": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "grounding": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "elapsed_seconds": 579.104,
+    "validated_pages": 32,
+    "failed_pages": 0,
+    "deferred_pages": 0,
+    "rejected_facts": 2,
+    "total_pages": 32
+  },
+  "input_tokens": 263758,
+  "output_tokens": 2313,
+  "title_calls": 0,
+  "failure": null,
+  "row_diff": {
+    "papers": {
+      "added": 1,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 7
+    },
+    "models": {
+      "added": 8,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 17
+    },
+    "datasets": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    },
+    "trained_on": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    },
+    "results": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    },
+    "contested": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    },
+    "analyses": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 10
+    },
+    "computations": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    }
+  },
+  "bundle_file_diff": {
+    "added": 1,
+    "removed": 0,
+    "changed": 0
+  },
+  "after_snapshot": 63,
+  "counts": {
+    "papers": 8,
+    "models": 25,
+    "datasets": 0,
+    "trained_on": 0,
+    "results": 0,
+    "contested": 0,
+    "analyses": 10,
+    "computations": 0
+  },
+  "checks": {
+    "check_errors": 0,
+    "validation": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "grounding": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "target_paper_rows": 1,
+  "action_delta": 4,
+  "media_delta": 2,
+  "unrelated_instance_rows_unchanged": true,
+  "official_diff": {
+    "errors": 0,
+    "warnings": 11,
+    "findings": 11
+  },
+  "coverage": {
+    "total_pages": 32,
+    "validated": 32,
+    "failed": 0,
+    "deferred": 0,
+    "running": 0,
+    "unattempted": 0,
+    "accepted_facts": 10,
+    "extracted_facts": 12
+  },
+  "source_batch_coverage": {
+    "definition": "Independent source batches fully validated; page payload validation alone is not complete page coverage.",
+    "pages_with_reports": 32,
+    "fully_scanned_source_pages": 0,
+    "partial_source_pages": 32,
+    "processed_batches": 5,
+    "failed_batches": 9,
+    "deferred_batches": 115,
+    "deferred_selections": 0,
+    "complete": false
+  },
+  "protected_unchanged": true,
+  "export_restore_verified": true,
+  "export_path": "C:\\Users\\clane\\Documents\\AI project\\setup\\submission2-recovery-20261207\\export\\ethan-bunagan-63",
+  "restore_config": "C:\\Users\\clane\\Documents\\AI project\\setup\\submission2-recovery-20261207\\restored\\kdb.toml"
+}

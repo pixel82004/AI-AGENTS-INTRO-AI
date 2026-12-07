@@ -1,0 +1,61 @@
+{
+  "status": "failed_attempt_report_only",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+      "git_blob_sha1": "625449502ba4b4d7c229c6ccee42e3ec41cc780c"
+    },
+    {
+      "path": "ATTEMPT-STATUS.json",
+      "bytes": 3192,
+      "sha256": "bdbc93a14defae190ca6d8d674665e8ef8fda3da7d51c8c82c76a175aab66bef",
+      "git_blob_sha1": "a2165feeb8a4206d8a403c077d9054d583e333fa"
+    },
+    {
+      "path": "BINDING-AUDIT.json",
+      "bytes": 352,
+      "sha256": "cb53f841d10c1bfcb7976e7cc101542d64ac939e79cc79422662c297f7905b35",
+      "git_blob_sha1": "188a666f9cd1b84e9a1e6183c21fe59cb7b884d9"
+    },
+    {
+      "path": "CHANGES-REPORT.md",
+      "bytes": 3812,
+      "sha256": "b654c733064d64d36a9142ca4bd36a60522cc43f28a17f685740cfa75405840e",
+      "git_blob_sha1": "4072bb510c6ba08e37f2c93db268a04871051114"
+    },
+    {
+      "path": "CHANGES-REPORT.pdf",
+      "bytes": 3263,
+      "sha256": "b7730f36e86776a2d4091281caafd4760a00483d467d7aef9674bec035d4f722",
+      "git_blob_sha1": "0bd57544441382fde1a44ac992b844ca57445166"
+    },
+    {
+      "path": "PAGE-DIAGNOSTICS.json",
+      "bytes": 92961,
+      "sha256": "bae12e0dac3eb158f2711328ec64a0c13f19dcf16420017446f3552858413bf0",
+      "git_blob_sha1": "b7a17464c95abdc93a8e239708860e59e2a1d6de"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4114,
+      "sha256": "8a16c4dde50121065bcd33c75d38c3d31708841282e9fe5844dde7714a09ad2e",
+      "git_blob_sha1": "db92d781bc081dc6c058c27c6c0589aba08dae71"
+    },
+    {
+      "path": "report-verification.json",
+      "bytes": 228,
+      "sha256": "83ed971d2851753dbc91eade5d2268f51c783b14a0d3b501a336705a98d02312",
+      "git_blob_sha1": "b2cff0fbc2cffa821d85c0dcf876566b961a6bea"
+    },
+    {
+      "path": "ROOT-CAUSE-AUDIT.json",
+      "bytes": 11659,
+      "sha256": "ebc6264685702c4b92f17a3eef22f39f30127af780a3384e4314d619cf675679",
+      "git_blob_sha1": "1ee7fa73f9ce93c46080c23a3c9bc6fb38371a30"
+    }
+  ],
+  "payload_file_count": 9,
+  "secret_scan_hits": 0
+}

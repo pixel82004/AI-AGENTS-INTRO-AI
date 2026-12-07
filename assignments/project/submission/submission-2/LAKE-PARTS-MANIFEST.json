@@ -1,0 +1,55 @@
+{
+  "archive_name": "submission2-populated-partial-snapshot63.zip",
+  "archive_bytes": 757284717,
+  "archive_sha256": "02ce8588c439fa13e32031f5a55e17bfddecb6c02b075d5692e22a5c1c3b00d6",
+  "archive_members": 188,
+  "snapshot": 63,
+  "parts": [
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part001",
+      "bytes": 90000000,
+      "sha256": "28aebdc4909a4f90f3460cae264f612f2352bf0d513af09413c3107ab35f3725"
+    },
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part002",
+      "bytes": 90000000,
+      "sha256": "2ca98d2018cc68e0941558cf158424c6d49d2f8f484c66eaef9557ecf1d3c7c7"
+    },
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part003",
+      "bytes": 90000000,
+      "sha256": "12663340bab7bed72953e48e46c486fef16f7f4e06c827283e600fbb8bfd5f44"
+    },
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part004",
+      "bytes": 90000000,
+      "sha256": "7012258e99f79c6561e8fea5b887d83cbaf7f63c7c2bb071989f2d8a9e4c7c2b"
+    },
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part005",
+      "bytes": 90000000,
+      "sha256": "20c0cd471c1f34573dd96622533ab2aa4ccd18838582bf7820b73b6e7e083fc3"
+    },
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part006",
+      "bytes": 90000000,
+      "sha256": "e3089d6ee12d9d693431c3f86b9e5b9af3524be58db2f936ce442116debce24e"
+    },
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part007",
+      "bytes": 90000000,
+      "sha256": "5a2f0e194f82919496ff1c5313f912b65af50a26c48d5ec563cb57eb3a794d1d"
+    },
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part008",
+      "bytes": 90000000,
+      "sha256": "963202f7a7aae790b89e05aa6fbd1264413892e7ebf80d6b5d8428acda63ab88"
+    },
+    {
+      "path": "lake-parts/submission2-populated-partial-snapshot63.zip.part009",
+      "bytes": 37284717,
+      "sha256": "43dabd15509e94beebdd272258a0c582ab02cfe710ebab88d92417235f202d03"
+    }
+  ],
+  "content": "Official export including catalog, all external parquet/media; matching full kdb ontology/PDF bundle; README and two operational audits. No executable code, weights, venv, private extraction payloads or QA history files. Stored library Analysis rows remain in the official lake."
+}

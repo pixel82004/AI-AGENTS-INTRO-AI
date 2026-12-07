@@ -1,0 +1,946 @@
+{
+  "archive_sha256": "02ce8588c439fa13e32031f5a55e17bfddecb6c02b075d5692e22a5c1c3b00d6",
+  "member_count": 188,
+  "files": [
+    {
+      "path": "export/ethan-bunagan-63/catalog/catalog.ducklake",
+      "bytes": 4993024,
+      "sha256": "98bdf66baac88d21f988552d14ad93f25e8b55b3f28e3959253beacbd05acfa4"
+    },
+    {
+      "path": "export/ethan-bunagan-63/manifest.json",
+      "bytes": 3211,
+      "sha256": "74c50d567eeaf47f74b5f62f782062bcf6a8420a2c69ed6729953dc051376f3f"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/0a62dc36bbbfdea232ad45a0ab75c82e9cf535b55333ff22c02d5da1897ccac3",
+      "bytes": 15668163,
+      "sha256": "0a62dc36bbbfdea232ad45a0ab75c82e9cf535b55333ff22c02d5da1897ccac3"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246",
+      "bytes": 4011306,
+      "sha256": "13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/2e2fe25860f5f9cee9e655a2714e9f2264a7a5078bcd267c16d3f39af461345a",
+      "bytes": 5353485,
+      "sha256": "2e2fe25860f5f9cee9e655a2714e9f2264a7a5078bcd267c16d3f39af461345a"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/3a5ff7869bc16b57666548e207e4d9d6a8bcb7e280cd80ed90348c93067004a7",
+      "bytes": 2085895,
+      "sha256": "3a5ff7869bc16b57666548e207e4d9d6a8bcb7e280cd80ed90348c93067004a7"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/4083f627c947682284aa36a79d8fa7c0212cbc84b4c26fc63f7382c90ea309ae",
+      "bytes": 15635942,
+      "sha256": "4083f627c947682284aa36a79d8fa7c0212cbc84b4c26fc63f7382c90ea309ae"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/4574f88925a60e68987945ee9f0f90e21f8c22a2235dbdad32563dd24df764c5",
+      "bytes": 3241233,
+      "sha256": "4574f88925a60e68987945ee9f0f90e21f8c22a2235dbdad32563dd24df764c5"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/49c16f57e5779451590d9ac912a23b63a242a3600068f6bacaffd281b357b21f",
+      "bytes": 15005828,
+      "sha256": "49c16f57e5779451590d9ac912a23b63a242a3600068f6bacaffd281b357b21f"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7",
+      "bytes": 6947607,
+      "sha256": "661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/6bcead793b7c1a69fde88bbd4e15faf1a7ee54cfd3d2a7bb162c56f5e3081a30",
+      "bytes": 9683922,
+      "sha256": "6bcead793b7c1a69fde88bbd4e15faf1a7ee54cfd3d2a7bb162c56f5e3081a30"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/7716624722cb0d9dde6d12354bb77a74d35ca2f5083c46bd2039781dd9a5341c",
+      "bytes": 37401164,
+      "sha256": "7716624722cb0d9dde6d12354bb77a74d35ca2f5083c46bd2039781dd9a5341c"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/7bf9c53fe0910195923da2960237b1f8dab6f72a1eae213551a740fe807dba0a",
+      "bytes": 14978861,
+      "sha256": "7bf9c53fe0910195923da2960237b1f8dab6f72a1eae213551a740fe807dba0a"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/81efe669c8fa50ffc7097886dc78a442fa7a8f7f2451684b93069cb9fbeda767",
+      "bytes": 14672588,
+      "sha256": "81efe669c8fa50ffc7097886dc78a442fa7a8f7f2451684b93069cb9fbeda767"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07",
+      "bytes": 9707714,
+      "sha256": "9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/a25176988a39cb946258bd447cf07fa83dff351c08a7cf6ec0a5b7086bf82c5c",
+      "bytes": 6959791,
+      "sha256": "a25176988a39cb946258bd447cf07fa83dff351c08a7cf6ec0a5b7086bf82c5c"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b",
+      "bytes": 3258884,
+      "sha256": "aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f",
+      "bytes": 6192199,
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/c8ad4741782fa8fb773377fbf61b8772b86574f255599a229d3f6ad4d878c60e",
+      "bytes": 2092247,
+      "sha256": "c8ad4741782fa8fb773377fbf61b8772b86574f255599a229d3f6ad4d878c60e"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/f00b54842ba2d176235e026def5f26d149845bef2218b8ee10475777565bf4fa",
+      "bytes": 14639598,
+      "sha256": "f00b54842ba2d176235e026def5f26d149845bef2218b8ee10475777565bf4fa"
+    },
+    {
+      "path": "export/ethan-bunagan-63/media/sha256/ff7d943e2eb37760df684f3ae2931a5a35ef8ea465bd387e62afe49507b8e414",
+      "bytes": 37420885,
+      "sha256": "ff7d943e2eb37760df684f3ae2931a5a35ef8ea465bd387e62afe49507b8e414"
+    },
+    {
+      "path": "kdb/annotated/2112.03227-c8ad4741782f.pdf",
+      "bytes": 2085895,
+      "sha256": "3a5ff7869bc16b57666548e207e4d9d6a8bcb7e280cd80ed90348c93067004a7"
+    },
+    {
+      "path": "kdb/annotated/2112.03227.pdf",
+      "bytes": 2082592,
+      "sha256": "2ec03acc513f3091cd2d65c51af796aa57ca356336ad76aab5b2070cdb90db0c"
+    },
+    {
+      "path": "kdb/annotated/2212.06817-81efe669c8fa.pdf",
+      "bytes": 14639598,
+      "sha256": "f00b54842ba2d176235e026def5f26d149845bef2218b8ee10475777565bf4fa"
+    },
+    {
+      "path": "kdb/annotated/2306.03310-ff7d943e2eb3.pdf",
+      "bytes": 37401164,
+      "sha256": "7716624722cb0d9dde6d12354bb77a74d35ca2f5083c46bd2039781dd9a5341c"
+    },
+    {
+      "path": "kdb/annotated/2306.03310.pdf",
+      "bytes": 37401701,
+      "sha256": "951cdcfac3ca615aea9671d97859dee05eda9510550cd559332a5044b13ad066"
+    },
+    {
+      "path": "kdb/annotated/2307.15818-0a62dc36bbbf.pdf",
+      "bytes": 15635942,
+      "sha256": "4083f627c947682284aa36a79d8fa7c0212cbc84b4c26fc63f7382c90ea309ae"
+    },
+    {
+      "path": "kdb/annotated/2307.15818.pdf",
+      "bytes": 15635099,
+      "sha256": "8cc3a82ad7baa76db21dd2205eddaae73d6565b3bb35e1210f2c20480c966b5c"
+    },
+    {
+      "path": "kdb/annotated/2308.12952-aa5fdac48bf9.pdf",
+      "bytes": 3241233,
+      "sha256": "4574f88925a60e68987945ee9f0f90e21f8c22a2235dbdad32563dd24df764c5"
+    },
+    {
+      "path": "kdb/annotated/2308.12952.pdf",
+      "bytes": 3240891,
+      "sha256": "700bb24df4bc8a76505cde0bd68b231b3b8ed489d874d7f9d56fa4c0a2fab7db"
+    },
+    {
+      "path": "kdb/annotated/2310.08864.pdf",
+      "bytes": 3994989,
+      "sha256": "9ab1d27a3dc8e40fa5eed101c5f6a6812b3b39a35e12a2cbc07755b96cf105b2"
+    },
+    {
+      "path": "kdb/annotated/2403.12945-9e40a9c934ce.pdf",
+      "bytes": 9683922,
+      "sha256": "6bcead793b7c1a69fde88bbd4e15faf1a7ee54cfd3d2a7bb162c56f5e3081a30"
+    },
+    {
+      "path": "kdb/annotated/2405.05941.pdf",
+      "bytes": 10049136,
+      "sha256": "0560a5b8681f6ba764a9971f926625d45579ff85c3cbdd0d9e48fc18545f819d"
+    },
+    {
+      "path": "kdb/annotated/2405.12213.pdf",
+      "bytes": 3651106,
+      "sha256": "e87de16902871537037dab4933076fe4e1eb58c2f30007731e3b9a981bc9a620"
+    },
+    {
+      "path": "kdb/annotated/2410.24164.pdf",
+      "bytes": 7898317,
+      "sha256": "5c579438b226d4b6b6afefcc5054f60d959316195ab522492d4e92144e49c0a6"
+    },
+    {
+      "path": "kdb/annotated/2411.19650-49c16f57e577.pdf",
+      "bytes": 14978861,
+      "sha256": "7bf9c53fe0910195923da2960237b1f8dab6f72a1eae213551a740fe807dba0a"
+    },
+    {
+      "path": "kdb/annotated/2502.19645.pdf",
+      "bytes": 26977438,
+      "sha256": "182c087084305c0daf3f65f5d3f487f7de7d8bc9828b39e80ff141b68e6f78b1"
+    },
+    {
+      "path": "kdb/annotated/2510.13626-661de08e0ed1.pdf",
+      "bytes": 6959791,
+      "sha256": "a25176988a39cb946258bd447cf07fa83dff351c08a7cf6ec0a5b7086bf82c5c"
+    },
+    {
+      "path": "kdb/annotated/2510.13626.pdf",
+      "bytes": 6957092,
+      "sha256": "eb553b27d6578505d5af0f14cad7c6e3e094fcb97a5db5c4ffe69c899b25ae46"
+    },
+    {
+      "path": "kdb/index.md",
+      "bytes": 332,
+      "sha256": "056ea54377ef1f7c64c3b93fac1d837e5a5bff45dcd668f385a7ae93fab1f51f"
+    },
+    {
+      "path": "kdb/log.md",
+      "bytes": 1124,
+      "sha256": "463e7797bae8c32d1ab816c9015c2c8a38e45262b6d7c5240fb861f21e3a2bcc"
+    },
+    {
+      "path": "kdb/ontology/core/classes/continuous-joint.md",
+      "bytes": 300,
+      "sha256": "a93e8ba7c68b1759c43c2088fb3b1b0a70392ad2d7291403714b118c4426766a"
+    },
+    {
+      "path": "kdb/ontology/core/classes/fixed-joint.md",
+      "bytes": 304,
+      "sha256": "50642708a3f00537f1a8225abadad822a356905f4bc90500263a1e3ebb0ce757"
+    },
+    {
+      "path": "kdb/ontology/core/classes/floating-joint.md",
+      "bytes": 302,
+      "sha256": "39330dce2cc33a46b24d525e31ebf6853c464e64f79af2adb4c0ac8e03e4778a"
+    },
+    {
+      "path": "kdb/ontology/core/classes/planar-joint.md",
+      "bytes": 333,
+      "sha256": "a19074a9dbc1dae5c3ee8416270e811f8370bceaf6cf9ec44c5955779b0ec6d0"
+    },
+    {
+      "path": "kdb/ontology/core/classes/prismatic-joint.md",
+      "bytes": 312,
+      "sha256": "75352572375934708ca9b98c525376479f858e5573683e3c3f5da356dce43585"
+    },
+    {
+      "path": "kdb/ontology/core/classes/revolute-joint.md",
+      "bytes": 311,
+      "sha256": "0be2b785a93861b3f291a257fe3934eb94ba5ea595cf1a525a4ea82e9c78b141"
+    },
+    {
+      "path": "kdb/ontology/core/index.md",
+      "bytes": 1317,
+      "sha256": "8c4ace56b91e250a179be03f93ec96c9ddd616caf7afecdebfe061e19de467ad"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/actuator.md",
+      "bytes": 355,
+      "sha256": "8b906093ef50528a054641a73c05b9f64c3a9b309b46a9cbe1b07199362739c2"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/document.md",
+      "bytes": 461,
+      "sha256": "10783e953155da9d9a709d0f3b5a7fcc7f7362c17ce4446aef2c7b3457dcda8f"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/gripper.md",
+      "bytes": 291,
+      "sha256": "06789df45b722fcb668f1a7eee6880e40cc4b77d49b695cb717149c1380cbe26"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/joint.md",
+      "bytes": 571,
+      "sha256": "37544317234a180aa914a3ebf8ceda736b660b89b4de53a331ac852b2ccbdecb"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/link.md",
+      "bytes": 371,
+      "sha256": "c64252aeb8e9e1fe4ffb6f8feee105321ee4bbaac1bd1493b248f704fd3b24aa"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/media-artifact.md",
+      "bytes": 413,
+      "sha256": "5aae123613d89edee1cd0cb8f4b813a47e734cd6ac97f5a265b9991381eb054f"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/observation.md",
+      "bytes": 388,
+      "sha256": "e4b263da6a0a2b57b82419372c5a0ff36e4253ea00867a55f447a0b8631ef0f7"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/robot.md",
+      "bytes": 319,
+      "sha256": "1aabc81ffbd9d51cbf3046e6c308a8e11369fe79c7de50862dade6490b622553"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/twin.md",
+      "bytes": 320,
+      "sha256": "a72111d1ef3238ec8309bdd0d50aaf5842b8c0bfaf93f200b3c5ac39c555f252"
+    },
+    {
+      "path": "kdb/ontology/core/ontology.md",
+      "bytes": 283,
+      "sha256": "df364cda5b18f6fefe9d54bf5545096b78247ba636eadcc928e7a2d22caba0e5"
+    },
+    {
+      "path": "kdb/ontology/core/properties/aliases.md",
+      "bytes": 216,
+      "sha256": "109bdacb05c2d68cefed1e8f8ee66ab50001f33838ea2445b03275954855488a"
+    },
+    {
+      "path": "kdb/ontology/core/properties/angle.md",
+      "bytes": 274,
+      "sha256": "139544f7ca04d4d31a14d06934456f5f34f24a0ac86b3f863783c6e9581cc9db"
+    },
+    {
+      "path": "kdb/ontology/core/properties/description.md",
+      "bytes": 234,
+      "sha256": "97a76d748078cde79203537b19059b42a8e59a4c66a92ae73fbffdcc5f24a759"
+    },
+    {
+      "path": "kdb/ontology/core/properties/evidence.md",
+      "bytes": 295,
+      "sha256": "a696fd6e15321d4e21a5af183465e64beb111786e6385ed72beba9430ea00a90"
+    },
+    {
+      "path": "kdb/ontology/core/properties/length.md",
+      "bytes": 284,
+      "sha256": "f95ede873faa6a6dc9fd6c75742257d262aac6b2dcf1a7aeb4253f553b7d4e5c"
+    },
+    {
+      "path": "kdb/ontology/core/properties/mass.md",
+      "bytes": 281,
+      "sha256": "5caa2f228471b8c72f9e416fd6e6435ba9953432aae14e66986130c9d9c8a4d6"
+    },
+    {
+      "path": "kdb/ontology/core/properties/media_type.md",
+      "bytes": 257,
+      "sha256": "9d098e89ee75774532dac5aa2c82a3837ef40d02c4346161ec7d91f72fb0585a"
+    },
+    {
+      "path": "kdb/ontology/core/properties/sha256.md",
+      "bytes": 280,
+      "sha256": "349ef3e20e754d949ea21bb82acc073478b79b4906ff9510983f6af28333a61f"
+    },
+    {
+      "path": "kdb/ontology/core/properties/title.md",
+      "bytes": 247,
+      "sha256": "bb42d2dedddbe04d9354a025dd3b00743dad766caa2588e287d7f481d97aedc3"
+    },
+    {
+      "path": "kdb/ontology/datasets/collection/human-collected.md",
+      "bytes": 633,
+      "sha256": "8c59bcc9559ab8ce2603628cd21b7462ea7d6e4ae6dbdb56a391d7fdff166116"
+    },
+    {
+      "path": "kdb/ontology/datasets/collection/pooled.md",
+      "bytes": 633,
+      "sha256": "ee9ffb523c20b49d9d7e11270821a07561466c08a1c5566b3a04ad2c49b6c007"
+    },
+    {
+      "path": "kdb/ontology/datasets/collection/programmatically-generated.md",
+      "bytes": 786,
+      "sha256": "801c3f512707177dbe4620b9e2f8eaf904a5165c0d5b2a050a3204403e37672f"
+    },
+    {
+      "path": "kdb/ontology/datasets/collection/simulated.md",
+      "bytes": 684,
+      "sha256": "a64f29ce14a525f22fdbd965433816561f5b6a52c96c2cd42d1b3d6dcb8ca8ae"
+    },
+    {
+      "path": "kdb/ontology/datasets/index.md",
+      "bytes": 491,
+      "sha256": "9b7e740b33a186090d4f04a17f1cd7d1d5f844851374539384dd1a683861c0c9"
+    },
+    {
+      "path": "kdb/ontology/datasets/ontology.md",
+      "bytes": 262,
+      "sha256": "01dc168b103f2ff1fc7f34a82c9a64d792d556d9f55b9387401b02241cd60f8c"
+    },
+    {
+      "path": "kdb/ontology/datasets/roles/co-training.md",
+      "bytes": 640,
+      "sha256": "80200b499b94ddcccb651381db5a319d7c27d5cf26d916d2a84e6525fc9ead9c"
+    },
+    {
+      "path": "kdb/ontology/datasets/roles/fine-tuning.md",
+      "bytes": 721,
+      "sha256": "7203ea64ccab75272e0cd3e2f9efdb0fd967586f45be383f6fbf3e57858b7d94"
+    },
+    {
+      "path": "kdb/ontology/datasets/roles/pretraining.md",
+      "bytes": 717,
+      "sha256": "67a6d968a2bfd913c08748ce27368d94d5eefff486d6bbbab4f392c34f6ce8c7"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/calvin.md",
+      "bytes": 668,
+      "sha256": "1a1a061b48913caeb48858bfb38fb6cd794fb697cb60472a4e6c3d2e64e27729"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-90.md",
+      "bytes": 619,
+      "sha256": "e184a3c5eb64d08dd447c520b1e59574fe237ddd68e9eb363f93f6a7b204d981"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-goal.md",
+      "bytes": 671,
+      "sha256": "7b6cdb95f7b05010b1c46d902e5b6a9f2ea91001f62050b84e53ad5792ee1b8f"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-long.md",
+      "bytes": 716,
+      "sha256": "2da7467b60f249c170c15af1301da6a529255ae079b64ec861ef083e6ffed858"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-object.md",
+      "bytes": 643,
+      "sha256": "c1776023bd971e519f86aed600c91c847363a80fa20db706387c183e202af322"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-plus.md",
+      "bytes": 652,
+      "sha256": "22407ba7a497adc92f55ac894d822daf472dcd3ad705cf43055bc91be499abf1"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-spatial.md",
+      "bytes": 690,
+      "sha256": "f921a51f7c382fed6d4d4aeec48ffa254ce71b68eb1c7675f9ab3f92158ba7b3"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero.md",
+      "bytes": 526,
+      "sha256": "2db4cd885ed4d53016654ef3404c823c07c884e1be55505b5d3ad53bbbfa01d3"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/simpler.md",
+      "bytes": 733,
+      "sha256": "12db66440b58fbf5865ff0c30b792b2350fbb9b388465cd3d7a0cdbd9e92cdfa"
+    },
+    {
+      "path": "kdb/ontology/robotics/embodiments/aloha.md",
+      "bytes": 490,
+      "sha256": "12e68ab27630525992e821960b45159c9404bac9e0bbc5ac02a4915ad598506b"
+    },
+    {
+      "path": "kdb/ontology/robotics/embodiments/franka-panda.md",
+      "bytes": 701,
+      "sha256": "7e0aa0a76cf5996c78f6368f40bde191479eb41e0c0231622443c861ea1aa542"
+    },
+    {
+      "path": "kdb/ontology/robotics/embodiments/google-robot.md",
+      "bytes": 595,
+      "sha256": "2250c3825fe4953932adf97aa8dcc2928278b054ca8be50b88a6d534cc763a91"
+    },
+    {
+      "path": "kdb/ontology/robotics/embodiments/widowx-250.md",
+      "bytes": 568,
+      "sha256": "2d4f845c422a54ef1489bd76840968510e86446b3c7bdbb3d215a630cb3c1392"
+    },
+    {
+      "path": "kdb/ontology/robotics/index.md",
+      "bytes": 1777,
+      "sha256": "86fda15ae3e6de0956214fca6a2dbf32fba3f4b0c03d0769cf1c56935cfd2faf"
+    },
+    {
+      "path": "kdb/ontology/robotics/models/vision-language-action-model.md",
+      "bytes": 696,
+      "sha256": "c54f51b05fc27a2944582d6d183c0502384b854f152761dc832728fd291cb11b"
+    },
+    {
+      "path": "kdb/ontology/robotics/ontology.md",
+      "bytes": 285,
+      "sha256": "41f87f163f451d99f31f0eece1a5d75958e6262d15cff68d348f49ccdcaa7e36"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/background-texture.md",
+      "bytes": 724,
+      "sha256": "65de9766f10e8661a3b3146909f6daff089fd1fd9e554de9de588bce54b446b1"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/camera-viewpoint.md",
+      "bytes": 734,
+      "sha256": "b39de80b9054306c766401c378f3d0da071c0f6fd0b613eb81893205d2c80ec9"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/language-instruction.md",
+      "bytes": 784,
+      "sha256": "fbb2ac969c74eba6c108fbbce9e868792e22b2c2acdc2e7b6083feb01075b4ed"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/light-conditions.md",
+      "bytes": 743,
+      "sha256": "ca616a583170660048d77d63a33a522ddcdba1e62e64bf3baa28b79b32801d40"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/object-layout.md",
+      "bytes": 695,
+      "sha256": "54156b166900a6867ad5f5e467c75faf3ef85e229bfff35274299a7b62724829"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/perturbation.md",
+      "bytes": 602,
+      "sha256": "cc4855fc31ba96a0dbba0e3b0443d5851a239bc59012be0dceaaaf69786a4dda"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/robot-initial-state.md",
+      "bytes": 710,
+      "sha256": "6a487c8e6f4ba440240ecdc3e5ab7244fd3e032b0627e025f7afc0e0dbb5ed53"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/sensor-noise.md",
+      "bytes": 701,
+      "sha256": "b0d93f533687838189d79a814f7fa22baf47c35d109c457af6e7378d56907af3"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/articulated-object-manipulation.md",
+      "bytes": 1487,
+      "sha256": "7e39816c86dfbc09ddc525b22f13417b5a566e854862b5a33f1ae2e8b8bc057b"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/folding.md",
+      "bytes": 621,
+      "sha256": "e268a7954aee7f85594525871c4cd962e0982567845bf8b28f6e29150a20e619"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/long-horizon-manipulation.md",
+      "bytes": 804,
+      "sha256": "849762e235b01e7b808ac7920e97578daa63b33272d91bc88518670349cc551f"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/manipulation.md",
+      "bytes": 643,
+      "sha256": "11cb59271100041a4ddcd0e4580616ccb41cbdb868707bf99d941cc501eee6e4"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/pick-and-place.md",
+      "bytes": 1202,
+      "sha256": "72baf16e02148638926bbd93300c84820c6fd73179b4b2845ef5b9f11295955b"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/pushing.md",
+      "bytes": 665,
+      "sha256": "0ec405a1ed3246c07cb55b7713044a9adcf591da77828debd73f0bad490f7379"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/stacking.md",
+      "bytes": 630,
+      "sha256": "0d6c3fd4322329b316a68cc0251b0e4204d875ef91adf7df90d0460502bb8178"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/sweeping.md",
+      "bytes": 613,
+      "sha256": "8a8c3a656b603c4eaf2ee37ae968ec7e99cf615cde50ad069a646a2c929e7dd5"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/analysis.md",
+      "bytes": 590,
+      "sha256": "f7512862c6a5ccd20a7939626425b567a7e878634d729f045e6a41b0421b5cd6"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/computation.md",
+      "bytes": 594,
+      "sha256": "d63cf75df9fc4810b1cea1df8b2019f6b5b042d1f694094fb4ca7da87f45b768"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/contested.md",
+      "bytes": 476,
+      "sha256": "dafc5b91f60da1fda84d5411b42e960de7ab48c140f15d798a2c6606f2a1dd33"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/dataset.md",
+      "bytes": 786,
+      "sha256": "321d0e07f02848faf846f2511cb81031c3be502838196582c7bd67b2ebacfd81"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/model.md",
+      "bytes": 592,
+      "sha256": "c70425bff7bb7505cb2ca321ce14d95280066b188ac0601363ba586b5d835d7c"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/paper.md",
+      "bytes": 526,
+      "sha256": "d7e7d8495163f3d05c3ed1d4146c5139b3da2639a57450a16e8c487771acf77d"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/result.md",
+      "bytes": 1015,
+      "sha256": "0a6e2db768c8b7ad4957d19bdadcd0abb096cac9615020f817ff052c668dce9e"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/trained-on.md",
+      "bytes": 557,
+      "sha256": "11fde11cf8a8cf3d61d997f558022a7c559fc37018eb091cfe47929a9454d91c"
+    },
+    {
+      "path": "kdb/ontology/vla/index.md",
+      "bytes": 1764,
+      "sha256": "06bceb114b2b58da541a459847b178522f3a78612b415061b5aeb5c38853d5eb"
+    },
+    {
+      "path": "kdb/ontology/vla/ontology.md",
+      "bytes": 375,
+      "sha256": "3f120611bd24f7423e49895bd2f9410cc780e4b1db45209ff512b0d0b95b607c"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/answer.md",
+      "bytes": 207,
+      "sha256": "179a9ccfe4a56763e5561b83bafb585878eace0b7497ca807a2c9bd0c36c26e7"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/arxiv_id.md",
+      "bytes": 233,
+      "sha256": "2ddc09328719cb53c1cdd0f4e690c70940e79fc544d13ae3fdc4e7c8b7db3295"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/benchmark.md",
+      "bytes": 231,
+      "sha256": "8128b07326fae283cba3f258caa273751e6f7d3d8369e7fa83b93f289b5c91b7"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/claim.md",
+      "bytes": 287,
+      "sha256": "ab177c394271f221c8d314d6bb380615208594018eb9c2dad5bec6063d8026f1"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/code.md",
+      "bytes": 207,
+      "sha256": "d6616991ae3b5f8e3773f728908ceb8c3f0239098d83aec7a61c438fde1de837"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/collection.md",
+      "bytes": 286,
+      "sha256": "a4ef16542aedfda38d724d09c136c48e9cdad35936477097efcbeb833cc03570"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/dataset.md",
+      "bytes": 202,
+      "sha256": "eecf563320694892d0b225fe5c2dd760061f4133660331da89cfe49dc03f57d0"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/disputed_by.md",
+      "bytes": 290,
+      "sha256": "4f7ab35515a0976d8f129d6a53ee792de68f98085de20e50ef3e393e9962c4de"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/drew_on.md",
+      "bytes": 211,
+      "sha256": "cbbc6ff8fb91d3bec8804a1fc8dd6eb09b3b90ea16d5bfadeff5087dfc13a543"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/embodiment.md",
+      "bytes": 229,
+      "sha256": "68cfe3be1a664c7644c3493908bec22c11cc8fb38a5dbbd215b3e09b239bbe35"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/embodiments.md",
+      "bytes": 238,
+      "sha256": "8e469a0a0a36fe35f9229d51c51820585ec3028419e4b8ed831cb50559b5cdbe"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/inputs.md",
+      "bytes": 267,
+      "sha256": "8d42955b1a4292cff28ed3abe2eb1ed67ae65f1faa2b40c0c2b521164b816d35"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/media.md",
+      "bytes": 250,
+      "sha256": "effd52c02a1bfc4e80c09bb1284032e44be07ea94ca1c3c3084d56951007455a"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/metric.md",
+      "bytes": 236,
+      "sha256": "3abd252b0123450238d1ffd3b86f98d6927bb2e567850f7c29754d6f27484d47"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/modalities.md",
+      "bytes": 266,
+      "sha256": "7ab1a0bfa0b36afe6ead2d34c852463ce2fa0e6c3636f0185e7652b98aa15c5f"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/model.md",
+      "bytes": 196,
+      "sha256": "a6d498def30536ae46ef6e0d11a3279066395d0f6ca51f396da1008f28121a20"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/model_class.md",
+      "bytes": 239,
+      "sha256": "6812c9d3b3a8c9defcc48aeb0438f0f5b0a539f7b5aaf28331696a2b0f5017a2"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/perturbation.md",
+      "bytes": 250,
+      "sha256": "c30776f983826ca0fe326cd7fd45f8348c83b440fb1c81900251bcd5fd0bc545"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/question.md",
+      "bytes": 215,
+      "sha256": "ca8df589321e5b0f97f460472e2098f0e384bddddcac2288d1ddf2a50566e276"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/role.md",
+      "bytes": 283,
+      "sha256": "304a62bd650f5eddb64e251092cc64e9fed9b3968024b2da571555da00fcd157"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/suite.md",
+      "bytes": 236,
+      "sha256": "0751285d95b8d8c6b00a83ea6e2bced6cdd3ec4f20c3e169b40c9fffd983d2c3"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/task.md",
+      "bytes": 216,
+      "sha256": "cddd54851719d65b10ccd5e3f7352fe9340bfb4095e241bf00ec06ea820ea271"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/tasks.md",
+      "bytes": 214,
+      "sha256": "095b3a0d3de11bfea44b0a77d088e2928b605c686e5e9b8ccc43180c9b2b9caf"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/trials.md",
+      "bytes": 227,
+      "sha256": "0e953ed65e8a4b1cb0d461f051f916a77acf184597694b7bf46ea8008ac6ef9a"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/trials_reported.md",
+      "bytes": 289,
+      "sha256": "471c59fb1e3de6ee52335a47018f5cc77ac356420e2e06674ba8e7beae7afde2"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/value.md",
+      "bytes": 227,
+      "sha256": "997f714729947136a12521f6e247b6f8e66d9b4422f2a925ce8091a67a5897cc"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/version.md",
+      "bytes": 224,
+      "sha256": "ff9da24443e790a5d7e99e34c2176f4c4605fbe07eed02ea7938dde9f8256385"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/collection/cross-embodiment-pooling.md",
+      "bytes": 777,
+      "sha256": "cfe47f0d654ae9f2d3a8ec20d8b44c4d25268fbff04753123078cb8f99174df5"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/collection/scripted-policy.md",
+      "bytes": 806,
+      "sha256": "588ea587f24bd4bfc69e52ec31c1f0c3f63769c0541cf047569f31a67929a2e4"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/collection/simulated-teleoperation.md",
+      "bytes": 848,
+      "sha256": "f4318e7b303db477f01a9bc0dcfa340909fe1dfc6085559dcba5f826dbad545c"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/collection/teleoperation.md",
+      "bytes": 712,
+      "sha256": "0f1790601ed064809c4c64b614e7b90415db2d0d029439d405cd02f8cc24edf3"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/index.md",
+      "bytes": 583,
+      "sha256": "e147e58630217930f11574a4ea8bac278d1a446f1bbde25e35be9c3fdd17d234"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/ontology.md",
+      "bytes": 399,
+      "sha256": "ab32dc2d1eebf09ef532f9ab63da49da26d62b48eedac5b9327616bf01d6c584"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/roles/cross-embodiment-pretraining.md",
+      "bytes": 770,
+      "sha256": "67ce6ca6e3c062cda493df4564d23e5d1cb1f65eec877cae5762cc329b646805"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/roles/lora-fine-tuning.md",
+      "bytes": 808,
+      "sha256": "20441a412e607b622c7ed28de765a00a4def181dbafd3799dfa25114a5682d73"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/roles/web-data-co-fine-tuning.md",
+      "bytes": 870,
+      "sha256": "0666c6a6e31780f9afeb0f9e4ad8f56cf7130f2d28424b9cfbad44686bf03af1"
+    },
+    {
+      "path": "kdb/papers/2112.03227.pdf",
+      "bytes": 2092247,
+      "sha256": "c8ad4741782fa8fb773377fbf61b8772b86574f255599a229d3f6ad4d878c60e"
+    },
+    {
+      "path": "kdb/papers/2212.06817.pdf",
+      "bytes": 14672588,
+      "sha256": "81efe669c8fa50ffc7097886dc78a442fa7a8f7f2451684b93069cb9fbeda767"
+    },
+    {
+      "path": "kdb/papers/2303.04137.pdf",
+      "bytes": 6192199,
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "path": "kdb/papers/2304.13705.pdf",
+      "bytes": 5353485,
+      "sha256": "2e2fe25860f5f9cee9e655a2714e9f2264a7a5078bcd267c16d3f39af461345a"
+    },
+    {
+      "path": "kdb/papers/2306.03310.pdf",
+      "bytes": 37420885,
+      "sha256": "ff7d943e2eb37760df684f3ae2931a5a35ef8ea465bd387e62afe49507b8e414"
+    },
+    {
+      "path": "kdb/papers/2307.15818.pdf",
+      "bytes": 15668163,
+      "sha256": "0a62dc36bbbfdea232ad45a0ab75c82e9cf535b55333ff22c02d5da1897ccac3"
+    },
+    {
+      "path": "kdb/papers/2308.12952.pdf",
+      "bytes": 3258884,
+      "sha256": "aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b"
+    },
+    {
+      "path": "kdb/papers/2310.08864.pdf",
+      "bytes": 4011306,
+      "sha256": "13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246"
+    },
+    {
+      "path": "kdb/papers/2403.12945.pdf",
+      "bytes": 9707714,
+      "sha256": "9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07"
+    },
+    {
+      "path": "kdb/papers/2405.05941.pdf",
+      "bytes": 10090162,
+      "sha256": "6a9481f3c0fc43fa6736e5f5fc8ddb72ebf05aad7dbd0ff31721e4d6bffec9e5"
+    },
+    {
+      "path": "kdb/papers/2405.12213.pdf",
+      "bytes": 3675649,
+      "sha256": "73bff297cfafe523319162124e6b7f96919c0930e0a380f307255c4c7464ac93"
+    },
+    {
+      "path": "kdb/papers/2406.09246.pdf",
+      "bytes": 13240309,
+      "sha256": "353c37df34458f12f969b14dfd8b77175b727b9cddea7bb891759beddeefe1be"
+    },
+    {
+      "path": "kdb/papers/2409.12514.pdf",
+      "bytes": 4781062,
+      "sha256": "57a8d723e8ec76f8c6fee0e74944b8f7308b87cabe6bd327050ae9ebb4a9753f"
+    },
+    {
+      "path": "kdb/papers/2410.07864.pdf",
+      "bytes": 9699239,
+      "sha256": "fabfa885b63f2d68b8e7868549563c346d4323a596d24ee3e43d0a62b4ef9667"
+    },
+    {
+      "path": "kdb/papers/2410.24164.pdf",
+      "bytes": 7893845,
+      "sha256": "fbdfba56258bdbd220207ba63410c6c943e43a73e97a7a5a47ca0bc74204f821"
+    },
+    {
+      "path": "kdb/papers/2411.19650.pdf",
+      "bytes": 15005828,
+      "sha256": "49c16f57e5779451590d9ac912a23b63a242a3600068f6bacaffd281b357b21f"
+    },
+    {
+      "path": "kdb/papers/2412.10345.pdf",
+      "bytes": 5716864,
+      "sha256": "cdf472fba7149b90b14b6a7345e0e6bb172d901827061a9012b8dadcef882c3d"
+    },
+    {
+      "path": "kdb/papers/2412.14058.pdf",
+      "bytes": 44633425,
+      "sha256": "8c9c4f9d1cd78b5c6f106f5e81f47119bb3de1ddfda31e96dc6ada7d10ea5041"
+    },
+    {
+      "path": "kdb/papers/2501.09747.pdf",
+      "bytes": 7468382,
+      "sha256": "3739b31f5fecdde371509ff5bb13619979734e894a255a9b264253f4cc53934a"
+    },
+    {
+      "path": "kdb/papers/2501.15830.pdf",
+      "bytes": 9730187,
+      "sha256": "d63e7346ca0f74282a9a575c05ea025318d40c72883874a2de1841a90d0e791e"
+    },
+    {
+      "path": "kdb/papers/2502.19645.pdf",
+      "bytes": 26994977,
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "path": "kdb/papers/2503.14734.pdf",
+      "bytes": 21021950,
+      "sha256": "76e38cf679637b816b16edf7170340883dd09175bf334aeeaed49392777731b9"
+    },
+    {
+      "path": "kdb/papers/2503.19757.pdf",
+      "bytes": 6898455,
+      "sha256": "6dc751b9a26e75b6b3474c66efc27c19cc50c7e9a73800eab842457736279fdd"
+    },
+    {
+      "path": "kdb/papers/2503.22020.pdf",
+      "bytes": 10164616,
+      "sha256": "20081e8c7efca4e4bf7f8d6e83ee69793a30961b5069975c0980dddb2cf211f0"
+    },
+    {
+      "path": "kdb/papers/2504.16054.pdf",
+      "bytes": 16213397,
+      "sha256": "6a1029fd8ab6944b74cf22f5e5d30e60bc15699d964b2900af799b807a34b64c"
+    },
+    {
+      "path": "kdb/papers/2504.19854.pdf",
+      "bytes": 6197904,
+      "sha256": "0e0b5466b1cdea7ef69866522192b8c0757cd3f8eda5d604b01a7b960aadd0a8"
+    },
+    {
+      "path": "kdb/papers/2505.06111.pdf",
+      "bytes": 5615232,
+      "sha256": "1b8551db322a0e31514601d9d84879f85a5c391e4911e40752ea9df7567196f5"
+    },
+    {
+      "path": "kdb/papers/2505.19789.pdf",
+      "bytes": 12642573,
+      "sha256": "2dc2c73ab51cf2a97f6e3223cf5dd229632afd599a38a9b515f39d46c2e411a9"
+    },
+    {
+      "path": "kdb/papers/2506.01844.pdf",
+      "bytes": 8921356,
+      "sha256": "cb1bb9a8f824187fcdc32af8c290214487c524f139a3c2def1c6d97adb1fa40c"
+    },
+    {
+      "path": "kdb/papers/2509.09674.pdf",
+      "bytes": 1423807,
+      "sha256": "c3f9c608ba58bb274dc6d093e78836603edfe3475278be19ff96b91b0654a3e5"
+    },
+    {
+      "path": "kdb/papers/2510.13626.pdf",
+      "bytes": 6947607,
+      "sha256": "661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7"
+    },
+    {
+      "path": "independent-final-audit.json",
+      "bytes": 2748,
+      "sha256": "bb2d3bc82db9215ab34e901fad719b982fc6b81d696d4ef54c906c20bf3cf290"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1239,
+      "sha256": "59015357f9322ab60449f4fbbd30d5b61da3c817ee3e3bf0100b94bd8a17500c"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 3834,
+      "sha256": "6c8338d0885f3893eed7d60aa073edc7b5dfe3cd90016189720707eb54025cbd"
+    }
+  ]
+}

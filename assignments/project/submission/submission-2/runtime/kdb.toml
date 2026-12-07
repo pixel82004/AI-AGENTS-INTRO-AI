@@ -1,0 +1,10 @@
+base_url = "http://127.0.0.1:11434/v1"
+model = "qwen3.5:4b-q4_K_M"
+context = 32768
+reasoning_effort = "none"
+
+[lake]
+catalog = "catalog/catalog.ducklake"
+data_path = "data/"
+team = "ethan-bunagan"
+iri_base = "https://data.aegean.ai/vla/ethan-bunagan/"

@@ -1,0 +1,87 @@
+{
+  "status": "verified_populated_partial",
+  "complete": false,
+  "independent_reopen": true,
+  "independent_restore_reopen": true,
+  "runtime_source_closure_unchanged": true,
+  "ingestion_process_exited": true,
+  "writer_lock_absent": true,
+  "protected_roots_unchanged": true,
+  "protected_inventory_sha256": "828e11c13c5174e31597d52e17bb82703fe8810c469fbeb7c82acd03a0729998",
+  "protected_groups": [
+    "failed_submission2_current",
+    "frozen_first_ten",
+    "interrupted_ledgers",
+    "interrupted_library_bundle",
+    "interrupted_library_lake",
+    "original_bundle",
+    "original_lake",
+    "phase1",
+    "prior_submission2"
+  ],
+  "official_diff": {
+    "errors": 0,
+    "warnings": 11,
+    "categories": [
+      {
+        "rule": "diff.row-added",
+        "level": "warning",
+        "table": "kdb.media",
+        "count": 2
+      },
+      {
+        "rule": "diff.row-added",
+        "level": "warning",
+        "table": "models",
+        "count": 8
+      },
+      {
+        "rule": "diff.row-added",
+        "level": "warning",
+        "table": "papers",
+        "count": 1
+      }
+    ],
+    "uncredited_changes": 0,
+    "interpretation": "All 11 warnings are the official tool notification category diff.row-added: 8 models, 1 paper, 2 media. No removed/changed/unlogged row finding. These are not unresolved validation/grounding errors; semantic classification and extraction coverage remain pending."
+  },
+  "coverage": {
+    "definition": "Independent source batches fully validated; page payload validation alone is not complete page coverage.",
+    "pages_with_reports": 32,
+    "fully_scanned_source_pages": 0,
+    "partial_source_pages": 32,
+    "processed_batches": 5,
+    "failed_batches": 9,
+    "deferred_batches": 115,
+    "deferred_selections": 0,
+    "complete": false
+  },
+  "counts": {
+    "papers": 8,
+    "models": 25,
+    "datasets": 0,
+    "trained_on": 0,
+    "results": 0,
+    "contested": 0,
+    "analyses": 10,
+    "computations": 0
+  },
+  "checks": {
+    "check_errors": 0,
+    "validation": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "grounding": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "unresolved": [
+    "Incomplete source coverage; only 5 batches processed, 9 failed, 115 deferred.",
+    "No new dataset, training-link or numerical-result rows.",
+    "Semantic model classification and aliases remain pending; mechanical grounding is not semantic entailment.",
+    "Current code changes remain a local review draft, not a published commit-aligned submission."
+  ],
+  "source_review_manifest": "C:\\Users\\clane\\Documents\\AI project\\setup\\submission2-recovery-code-review\\manifest.json"
+}

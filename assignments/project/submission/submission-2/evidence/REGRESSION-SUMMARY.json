@@ -1,0 +1,8 @@
+{
+  "tests": 191,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "junit_sha256": "4e892c21551f38c8e6a70576a5aef1ac0694470b4fb671ce4b9c16d82da4b993",
+  "scope": "Focused source-selection/header/batch/writer regressions; not a whole-project pass."
+}
