@@ -1,8 +1,4 @@
 # Physical AI kDB — Submission 1 - I screwed this up
-
-Ethan Bunagan (`pixel82004`). This is an honest partial Submission 1 baseline, **not full-course completion**. This README overrides historical claims in IMPLEMENTATION.md.
-
-
 ## Install
 
 Use Python 3.11+ (exercised with 3.13) and uv. From this directory:
