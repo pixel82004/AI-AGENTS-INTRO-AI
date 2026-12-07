@@ -1,0 +1,13 @@
+{
+  "retained_binding": {
+    "models_checked": 10,
+    "canonical_name_absent_from_own_evidence": 10,
+    "model_facts_with_absent_aliases": 0,
+    "absent_alias_count": 0
+  },
+  "fictional_original_writer_rejections_verified": 2,
+  "model_calls": 0,
+  "lake_opens": 0,
+  "changes_to_retained_payloads": 0,
+  "changes_to_validators": 0
+}

@@ -1,0 +1,3728 @@
+[
+  {
+    "page": 1,
+    "status": "failed",
+    "seconds": 93.463,
+    "requests": 1,
+    "diagnostic": {
+      "error_type": "RunTimedOut",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 623,
+          "function": "run"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 1498,
+          "function": "iter"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 4622,
+          "function": "open"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 768,
+          "function": "__aexit__"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 751,
+          "function": "__aexit__"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 4594,
+          "function": "_translate_cancellation"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "__init__.py",
+              "line": 4577,
+              "function": "_translate_cancellation"
+            },
+            {
+              "file": "__init__.py",
+              "line": 4746,
+              "function": "open"
+            },
+            {
+              "file": "__init__.py",
+              "line": 1499,
+              "function": "iter"
+            },
+            {
+              "file": "abstract.py",
+              "line": 686,
+              "function": "run"
+            },
+            {
+              "file": "run.py",
+              "line": 656,
+              "function": "next"
+            },
+            {
+              "file": "run.py",
+              "line": 571,
+              "function": "_run_node_with_hooks"
+            },
+            {
+              "file": "run.py",
+              "line": 551,
+              "function": "lifecycle"
+            },
+            {
+              "file": "run.py",
+              "line": 670,
+              "function": "_stream_and_advance"
+            },
+            {
+              "file": "run.py",
+              "line": 466,
+              "function": "_advance_graph"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 579,
+              "function": "next"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 552,
+              "function": "__anext__"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 682,
+              "function": "iter_graph"
+            },
+            {
+              "file": "_streams.py",
+              "line": 37,
+              "function": "__anext__"
+            },
+            {
+              "file": "memory.py",
+              "line": 126,
+              "function": "receive"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1936,
+              "function": "wait"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        },
+        {
+          "error_type": "WouldBlock",
+          "frames": [
+            {
+              "file": "memory.py",
+              "line": 118,
+              "function": "receive"
+            },
+            {
+              "file": "memory.py",
+              "line": 113,
+              "function": "receive_nowait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "RunTimedOut"
+        },
+        {
+          "type": "CancelledError"
+        },
+        {
+          "type": "WouldBlock"
+        }
+      ]
+    }
+  },
+  {
+    "page": 2,
+    "status": "failed",
+    "seconds": 78.216,
+    "requests": 1,
+    "diagnostic": {
+      "error_type": "ModelAPIError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1843,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2245,
+          "function": "_recover_model_request_error"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1829,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1297,
+          "function": "model_request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1384,
+          "function": "request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1477,
+          "function": "_completions_create"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 162,
+          "function": "__exit__"
+        },
+        {
+          "file": "openai.py",
+          "line": 255,
+          "function": "_map_api_errors"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "APITimeoutError",
+          "frames": [
+            {
+              "file": "openai.py",
+              "line": 239,
+              "function": "_map_api_errors"
+            },
+            {
+              "file": "openai.py",
+              "line": 1486,
+              "function": "_completions_create"
+            },
+            {
+              "file": "completions.py",
+              "line": 2952,
+              "function": "create"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 2087,
+              "function": "post"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1825,
+              "function": "request"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "_base_client.py",
+              "line": 1807,
+              "function": "request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1414,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1393,
+              "function": "_send_with_auth_retry"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1724,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1817,
+              "function": "send"
+            },
+            {
+              "file": "_client.py",
+              "line": 1845,
+              "function": "_send_handling_auth"
+            },
+            {
+              "file": "_client.py",
+              "line": 1880,
+              "function": "_send_handling_redirects"
+            },
+            {
+              "file": "_client.py",
+              "line": 1914,
+              "function": "_send_single_request"
+            },
+            {
+              "file": "default.py",
+              "line": 387,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "default.py",
+              "line": 115,
+              "function": "map_httpcore_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "default.py",
+              "line": 98,
+              "function": "map_httpcore_exceptions"
+            },
+            {
+              "file": "default.py",
+              "line": 388,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 242,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 224,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection.py",
+              "line": 96,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 125,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 97,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 167,
+              "function": "_receive_response_headers"
+            },
+            {
+              "file": "http11.py",
+              "line": 200,
+              "function": "_receive_event"
+            },
+            {
+              "file": "anyio.py",
+              "line": 34,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_exceptions.py",
+              "line": 17,
+              "function": "map_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "TimeoutError",
+          "frames": [
+            {
+              "file": "_exceptions.py",
+              "line": 13,
+              "function": "map_exceptions"
+            },
+            {
+              "file": "anyio.py",
+              "line": 35,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 178,
+              "function": "fail_after"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 155,
+              "function": "fail_at"
+            }
+          ]
+        },
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "_tasks.py",
+              "line": 152,
+              "function": "fail_at"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 179,
+              "function": "fail_after"
+            },
+            {
+              "file": "anyio.py",
+              "line": 37,
+              "function": "read"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1407,
+              "function": "receive"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "ModelAPIError"
+        },
+        {
+          "type": "APITimeoutError"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "TimeoutError"
+        },
+        {
+          "type": "CancelledError"
+        }
+      ]
+    }
+  },
+  {
+    "page": 3,
+    "status": "failed",
+    "seconds": 3.372,
+    "requests": 1,
+    "diagnostic": {
+      "error_type": "IngestBudgetError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1813,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2016,
+          "function": "_apply_before_model_request"
+        },
+        {
+          "file": "combined.py",
+          "line": 677,
+          "function": "before_model_request"
+        },
+        {
+          "file": "ingest_budget.py",
+          "line": 25,
+          "function": "before_model_request"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "ExceptionGroup",
+          "frames": [
+            {
+              "file": "graph_builder.py",
+              "line": 1128,
+              "function": "_unwrap_exception_groups"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 751,
+              "function": "__aexit__"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 847,
+              "function": "__aexit__"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "IngestBudgetError"
+        },
+        {
+          "type": "ExceptionGroup"
+        }
+      ]
+    }
+  },
+  {
+    "page": 4,
+    "status": "failed",
+    "seconds": 78.505,
+    "requests": 1,
+    "diagnostic": {
+      "error_type": "ModelAPIError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1843,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2245,
+          "function": "_recover_model_request_error"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1829,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1297,
+          "function": "model_request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1384,
+          "function": "request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1477,
+          "function": "_completions_create"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 162,
+          "function": "__exit__"
+        },
+        {
+          "file": "openai.py",
+          "line": 255,
+          "function": "_map_api_errors"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "APITimeoutError",
+          "frames": [
+            {
+              "file": "openai.py",
+              "line": 239,
+              "function": "_map_api_errors"
+            },
+            {
+              "file": "openai.py",
+              "line": 1486,
+              "function": "_completions_create"
+            },
+            {
+              "file": "completions.py",
+              "line": 2952,
+              "function": "create"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 2087,
+              "function": "post"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1825,
+              "function": "request"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "_base_client.py",
+              "line": 1807,
+              "function": "request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1414,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1393,
+              "function": "_send_with_auth_retry"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1724,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1817,
+              "function": "send"
+            },
+            {
+              "file": "_client.py",
+              "line": 1845,
+              "function": "_send_handling_auth"
+            },
+            {
+              "file": "_client.py",
+              "line": 1880,
+              "function": "_send_handling_redirects"
+            },
+            {
+              "file": "_client.py",
+              "line": 1914,
+              "function": "_send_single_request"
+            },
+            {
+              "file": "default.py",
+              "line": 387,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "default.py",
+              "line": 115,
+              "function": "map_httpcore_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "default.py",
+              "line": 98,
+              "function": "map_httpcore_exceptions"
+            },
+            {
+              "file": "default.py",
+              "line": 388,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 242,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 224,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection.py",
+              "line": 96,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 125,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 97,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 167,
+              "function": "_receive_response_headers"
+            },
+            {
+              "file": "http11.py",
+              "line": 200,
+              "function": "_receive_event"
+            },
+            {
+              "file": "anyio.py",
+              "line": 34,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_exceptions.py",
+              "line": 17,
+              "function": "map_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "TimeoutError",
+          "frames": [
+            {
+              "file": "_exceptions.py",
+              "line": 13,
+              "function": "map_exceptions"
+            },
+            {
+              "file": "anyio.py",
+              "line": 35,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 178,
+              "function": "fail_after"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 155,
+              "function": "fail_at"
+            }
+          ]
+        },
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "_tasks.py",
+              "line": 152,
+              "function": "fail_at"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 179,
+              "function": "fail_after"
+            },
+            {
+              "file": "anyio.py",
+              "line": 37,
+              "function": "read"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1407,
+              "function": "receive"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "ModelAPIError"
+        },
+        {
+          "type": "APITimeoutError"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "TimeoutError"
+        },
+        {
+          "type": "CancelledError"
+        }
+      ]
+    }
+  },
+  {
+    "page": 5,
+    "status": "failed",
+    "seconds": 78.848,
+    "requests": 1,
+    "diagnostic": {
+      "error_type": "ModelAPIError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1843,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2245,
+          "function": "_recover_model_request_error"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1829,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1297,
+          "function": "model_request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1384,
+          "function": "request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1477,
+          "function": "_completions_create"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 162,
+          "function": "__exit__"
+        },
+        {
+          "file": "openai.py",
+          "line": 255,
+          "function": "_map_api_errors"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "APITimeoutError",
+          "frames": [
+            {
+              "file": "openai.py",
+              "line": 239,
+              "function": "_map_api_errors"
+            },
+            {
+              "file": "openai.py",
+              "line": 1486,
+              "function": "_completions_create"
+            },
+            {
+              "file": "completions.py",
+              "line": 2952,
+              "function": "create"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 2087,
+              "function": "post"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1825,
+              "function": "request"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "_base_client.py",
+              "line": 1807,
+              "function": "request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1414,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1393,
+              "function": "_send_with_auth_retry"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1724,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1817,
+              "function": "send"
+            },
+            {
+              "file": "_client.py",
+              "line": 1845,
+              "function": "_send_handling_auth"
+            },
+            {
+              "file": "_client.py",
+              "line": 1880,
+              "function": "_send_handling_redirects"
+            },
+            {
+              "file": "_client.py",
+              "line": 1914,
+              "function": "_send_single_request"
+            },
+            {
+              "file": "default.py",
+              "line": 387,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "default.py",
+              "line": 115,
+              "function": "map_httpcore_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "default.py",
+              "line": 98,
+              "function": "map_httpcore_exceptions"
+            },
+            {
+              "file": "default.py",
+              "line": 388,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 242,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 224,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection.py",
+              "line": 96,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 125,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 97,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 167,
+              "function": "_receive_response_headers"
+            },
+            {
+              "file": "http11.py",
+              "line": 200,
+              "function": "_receive_event"
+            },
+            {
+              "file": "anyio.py",
+              "line": 34,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_exceptions.py",
+              "line": 17,
+              "function": "map_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "TimeoutError",
+          "frames": [
+            {
+              "file": "_exceptions.py",
+              "line": 13,
+              "function": "map_exceptions"
+            },
+            {
+              "file": "anyio.py",
+              "line": 35,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 178,
+              "function": "fail_after"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 155,
+              "function": "fail_at"
+            }
+          ]
+        },
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "_tasks.py",
+              "line": 152,
+              "function": "fail_at"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 179,
+              "function": "fail_after"
+            },
+            {
+              "file": "anyio.py",
+              "line": 37,
+              "function": "read"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1407,
+              "function": "receive"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "ModelAPIError"
+        },
+        {
+          "type": "APITimeoutError"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "TimeoutError"
+        },
+        {
+          "type": "CancelledError"
+        }
+      ]
+    }
+  },
+  {
+    "page": 6,
+    "status": "failed",
+    "seconds": 78.255,
+    "requests": 1,
+    "diagnostic": {
+      "error_type": "ModelAPIError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1843,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2245,
+          "function": "_recover_model_request_error"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1829,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1297,
+          "function": "model_request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1384,
+          "function": "request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1477,
+          "function": "_completions_create"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 162,
+          "function": "__exit__"
+        },
+        {
+          "file": "openai.py",
+          "line": 255,
+          "function": "_map_api_errors"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "APITimeoutError",
+          "frames": [
+            {
+              "file": "openai.py",
+              "line": 239,
+              "function": "_map_api_errors"
+            },
+            {
+              "file": "openai.py",
+              "line": 1486,
+              "function": "_completions_create"
+            },
+            {
+              "file": "completions.py",
+              "line": 2952,
+              "function": "create"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 2087,
+              "function": "post"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1825,
+              "function": "request"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "_base_client.py",
+              "line": 1807,
+              "function": "request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1414,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1393,
+              "function": "_send_with_auth_retry"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1724,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1817,
+              "function": "send"
+            },
+            {
+              "file": "_client.py",
+              "line": 1845,
+              "function": "_send_handling_auth"
+            },
+            {
+              "file": "_client.py",
+              "line": 1880,
+              "function": "_send_handling_redirects"
+            },
+            {
+              "file": "_client.py",
+              "line": 1914,
+              "function": "_send_single_request"
+            },
+            {
+              "file": "default.py",
+              "line": 387,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "default.py",
+              "line": 115,
+              "function": "map_httpcore_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "default.py",
+              "line": 98,
+              "function": "map_httpcore_exceptions"
+            },
+            {
+              "file": "default.py",
+              "line": 388,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 242,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 224,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection.py",
+              "line": 96,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 125,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 97,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 167,
+              "function": "_receive_response_headers"
+            },
+            {
+              "file": "http11.py",
+              "line": 200,
+              "function": "_receive_event"
+            },
+            {
+              "file": "anyio.py",
+              "line": 34,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_exceptions.py",
+              "line": 17,
+              "function": "map_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "TimeoutError",
+          "frames": [
+            {
+              "file": "_exceptions.py",
+              "line": 13,
+              "function": "map_exceptions"
+            },
+            {
+              "file": "anyio.py",
+              "line": 35,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 178,
+              "function": "fail_after"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 155,
+              "function": "fail_at"
+            }
+          ]
+        },
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "_tasks.py",
+              "line": 152,
+              "function": "fail_at"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 179,
+              "function": "fail_after"
+            },
+            {
+              "file": "anyio.py",
+              "line": 37,
+              "function": "read"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1407,
+              "function": "receive"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "ModelAPIError"
+        },
+        {
+          "type": "APITimeoutError"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "TimeoutError"
+        },
+        {
+          "type": "CancelledError"
+        }
+      ]
+    }
+  },
+  {
+    "page": 7,
+    "status": "failed",
+    "seconds": 3.295,
+    "requests": 1,
+    "diagnostic": {
+      "error_type": "IngestBudgetError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1813,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2016,
+          "function": "_apply_before_model_request"
+        },
+        {
+          "file": "combined.py",
+          "line": 677,
+          "function": "before_model_request"
+        },
+        {
+          "file": "ingest_budget.py",
+          "line": 25,
+          "function": "before_model_request"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "ExceptionGroup",
+          "frames": [
+            {
+              "file": "graph_builder.py",
+              "line": 1128,
+              "function": "_unwrap_exception_groups"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 751,
+              "function": "__aexit__"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 847,
+              "function": "__aexit__"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "IngestBudgetError"
+        },
+        {
+          "type": "ExceptionGroup"
+        }
+      ]
+    }
+  },
+  {
+    "page": 8,
+    "status": "validated_by_extractor",
+    "facts": 1,
+    "seconds": 26.992,
+    "requests": 2
+  },
+  {
+    "page": 9,
+    "status": "failed",
+    "seconds": 3.246,
+    "requests": 2,
+    "diagnostic": {
+      "error_type": "IngestBudgetError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1813,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2016,
+          "function": "_apply_before_model_request"
+        },
+        {
+          "file": "combined.py",
+          "line": 677,
+          "function": "before_model_request"
+        },
+        {
+          "file": "ingest_budget.py",
+          "line": 25,
+          "function": "before_model_request"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "ExceptionGroup",
+          "frames": [
+            {
+              "file": "graph_builder.py",
+              "line": 1128,
+              "function": "_unwrap_exception_groups"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 751,
+              "function": "__aexit__"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 847,
+              "function": "__aexit__"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "IngestBudgetError"
+        },
+        {
+          "type": "ExceptionGroup"
+        }
+      ]
+    }
+  },
+  {
+    "page": 10,
+    "status": "failed",
+    "seconds": 93.265,
+    "requests": 3,
+    "diagnostic": {
+      "error_type": "RunTimedOut",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 623,
+          "function": "run"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 1498,
+          "function": "iter"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 4622,
+          "function": "open"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 768,
+          "function": "__aexit__"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 751,
+          "function": "__aexit__"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 4594,
+          "function": "_translate_cancellation"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "__init__.py",
+              "line": 4577,
+              "function": "_translate_cancellation"
+            },
+            {
+              "file": "__init__.py",
+              "line": 4746,
+              "function": "open"
+            },
+            {
+              "file": "__init__.py",
+              "line": 1499,
+              "function": "iter"
+            },
+            {
+              "file": "abstract.py",
+              "line": 686,
+              "function": "run"
+            },
+            {
+              "file": "run.py",
+              "line": 656,
+              "function": "next"
+            },
+            {
+              "file": "run.py",
+              "line": 571,
+              "function": "_run_node_with_hooks"
+            },
+            {
+              "file": "run.py",
+              "line": 551,
+              "function": "lifecycle"
+            },
+            {
+              "file": "run.py",
+              "line": 670,
+              "function": "_stream_and_advance"
+            },
+            {
+              "file": "run.py",
+              "line": 466,
+              "function": "_advance_graph"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 579,
+              "function": "next"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 552,
+              "function": "__anext__"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 682,
+              "function": "iter_graph"
+            },
+            {
+              "file": "_streams.py",
+              "line": 37,
+              "function": "__anext__"
+            },
+            {
+              "file": "memory.py",
+              "line": 126,
+              "function": "receive"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1936,
+              "function": "wait"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        },
+        {
+          "error_type": "WouldBlock",
+          "frames": [
+            {
+              "file": "memory.py",
+              "line": 118,
+              "function": "receive"
+            },
+            {
+              "file": "memory.py",
+              "line": 113,
+              "function": "receive_nowait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "RunTimedOut"
+        },
+        {
+          "type": "CancelledError"
+        },
+        {
+          "type": "WouldBlock"
+        }
+      ]
+    }
+  },
+  {
+    "page": 11,
+    "status": "failed",
+    "seconds": 78.306,
+    "requests": 3,
+    "diagnostic": {
+      "error_type": "ModelAPIError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1843,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2245,
+          "function": "_recover_model_request_error"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1829,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1297,
+          "function": "model_request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1384,
+          "function": "request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1477,
+          "function": "_completions_create"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 162,
+          "function": "__exit__"
+        },
+        {
+          "file": "openai.py",
+          "line": 255,
+          "function": "_map_api_errors"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "APITimeoutError",
+          "frames": [
+            {
+              "file": "openai.py",
+              "line": 239,
+              "function": "_map_api_errors"
+            },
+            {
+              "file": "openai.py",
+              "line": 1486,
+              "function": "_completions_create"
+            },
+            {
+              "file": "completions.py",
+              "line": 2952,
+              "function": "create"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 2087,
+              "function": "post"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1825,
+              "function": "request"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "_base_client.py",
+              "line": 1807,
+              "function": "request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1414,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1393,
+              "function": "_send_with_auth_retry"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1724,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1817,
+              "function": "send"
+            },
+            {
+              "file": "_client.py",
+              "line": 1845,
+              "function": "_send_handling_auth"
+            },
+            {
+              "file": "_client.py",
+              "line": 1880,
+              "function": "_send_handling_redirects"
+            },
+            {
+              "file": "_client.py",
+              "line": 1914,
+              "function": "_send_single_request"
+            },
+            {
+              "file": "default.py",
+              "line": 387,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "default.py",
+              "line": 115,
+              "function": "map_httpcore_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "default.py",
+              "line": 98,
+              "function": "map_httpcore_exceptions"
+            },
+            {
+              "file": "default.py",
+              "line": 388,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 242,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 224,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection.py",
+              "line": 96,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 125,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 97,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 167,
+              "function": "_receive_response_headers"
+            },
+            {
+              "file": "http11.py",
+              "line": 200,
+              "function": "_receive_event"
+            },
+            {
+              "file": "anyio.py",
+              "line": 34,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_exceptions.py",
+              "line": 17,
+              "function": "map_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "TimeoutError",
+          "frames": [
+            {
+              "file": "_exceptions.py",
+              "line": 13,
+              "function": "map_exceptions"
+            },
+            {
+              "file": "anyio.py",
+              "line": 35,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 178,
+              "function": "fail_after"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 155,
+              "function": "fail_at"
+            }
+          ]
+        },
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "_tasks.py",
+              "line": 152,
+              "function": "fail_at"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 179,
+              "function": "fail_after"
+            },
+            {
+              "file": "anyio.py",
+              "line": 37,
+              "function": "read"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1407,
+              "function": "receive"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "ModelAPIError"
+        },
+        {
+          "type": "APITimeoutError"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "TimeoutError"
+        },
+        {
+          "type": "CancelledError"
+        }
+      ]
+    }
+  },
+  {
+    "page": 12,
+    "status": "failed",
+    "seconds": 87.352,
+    "requests": 5,
+    "diagnostic": {
+      "error_type": "UnexpectedModelBehavior",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2365,
+          "function": "run"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 221,
+          "function": "__aexit__"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2386,
+          "function": "stream"
+        },
+        {
+          "file": "combined.py",
+          "line": 662,
+          "function": "wrap_run_event_stream"
+        },
+        {
+          "file": "abstract.py",
+          "line": 939,
+          "function": "wrap_run_event_stream"
+        },
+        {
+          "file": "abstract.py",
+          "line": 939,
+          "function": "wrap_run_event_stream"
+        },
+        {
+          "file": "abstract.py",
+          "line": 939,
+          "function": "wrap_run_event_stream"
+        },
+        {
+          "file": "_run_context.py",
+          "line": 104,
+          "function": "dispatch_event_stream"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 235,
+          "function": "_with_event_stream_buffer"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2603,
+          "function": "_run_stream"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2599,
+          "function": "_run_stream"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 464,
+          "function": "consume_output_retry"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "ToolRetryError",
+          "frames": [
+            {
+              "file": "_agent_graph.py",
+              "line": 2587,
+              "function": "_run_stream"
+            },
+            {
+              "file": "_agent_graph.py",
+              "line": 2778,
+              "function": "_handle_text_response"
+            },
+            {
+              "file": "_agent_graph.py",
+              "line": 2789,
+              "function": "_process_text_response"
+            },
+            {
+              "file": "_output.py",
+              "line": 347,
+              "function": "run_output_with_hooks"
+            },
+            {
+              "file": "_output.py",
+              "line": 218,
+              "function": "run_output_process_hooks"
+            }
+          ]
+        },
+        {
+          "error_type": "ModelRetry",
+          "frames": [
+            {
+              "file": "_output.py",
+              "line": 211,
+              "function": "run_output_process_hooks"
+            },
+            {
+              "file": "combined.py",
+              "line": 961,
+              "function": "wrap_output_process"
+            },
+            {
+              "file": "combined.py",
+              "line": 1109,
+              "function": "wrapped"
+            },
+            {
+              "file": "abstract.py",
+              "line": 1370,
+              "function": "wrap_output_process"
+            },
+            {
+              "file": "combined.py",
+              "line": 1109,
+              "function": "wrapped"
+            },
+            {
+              "file": "abstract.py",
+              "line": 1370,
+              "function": "wrap_output_process"
+            },
+            {
+              "file": "combined.py",
+              "line": 1109,
+              "function": "wrapped"
+            },
+            {
+              "file": "abstract.py",
+              "line": 1370,
+              "function": "wrap_output_process"
+            },
+            {
+              "file": "_output.py",
+              "line": 196,
+              "function": "lifecycle"
+            },
+            {
+              "file": "_output.py",
+              "line": 329,
+              "function": "do_process"
+            },
+            {
+              "file": "_output.py",
+              "line": 440,
+              "function": "validate"
+            },
+            {
+              "file": "_utils.py",
+              "line": 199,
+              "function": "run_in_executor"
+            },
+            {
+              "file": "to_thread.py",
+              "line": 65,
+              "function": "run_sync"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 2706,
+              "function": "run_sync_in_worker_thread"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1100,
+              "function": "run"
+            },
+            {
+              "file": "_utils.py",
+              "line": 186,
+              "function": "call_with_sync_agent_guard"
+            },
+            {
+              "file": "ingest.py",
+              "line": 143,
+              "function": "exact_evidence"
+            }
+          ]
+        },
+        {
+          "error_type": "ValueError",
+          "frames": [
+            {
+              "file": "ingest.py",
+              "line": 135,
+              "function": "exact_evidence"
+            },
+            {
+              "file": "ingest_evidence.py",
+              "line": 57,
+              "function": "evidence_refs"
+            },
+            {
+              "file": "ingest_evidence.py",
+              "line": 121,
+              "function": "_one_ref"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "UnexpectedModelBehavior"
+        },
+        {
+          "type": "ToolRetryError"
+        },
+        {
+          "type": "ModelRetry"
+        },
+        {
+          "type": "ValueError"
+        }
+      ]
+    }
+  },
+  {
+    "page": 13,
+    "status": "validated_by_extractor",
+    "facts": 3,
+    "seconds": 19.022,
+    "requests": 6
+  },
+  {
+    "page": 14,
+    "status": "validated_by_extractor",
+    "facts": 10,
+    "seconds": 63.645,
+    "requests": 8
+  },
+  {
+    "page": 15,
+    "status": "failed",
+    "seconds": 78.148,
+    "requests": 8,
+    "diagnostic": {
+      "error_type": "ModelAPIError",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 686,
+          "function": "run"
+        },
+        {
+          "file": "run.py",
+          "line": 656,
+          "function": "next"
+        },
+        {
+          "file": "run.py",
+          "line": 571,
+          "function": "_run_node_with_hooks"
+        },
+        {
+          "file": "run.py",
+          "line": 551,
+          "function": "lifecycle"
+        },
+        {
+          "file": "run.py",
+          "line": 670,
+          "function": "_stream_and_advance"
+        },
+        {
+          "file": "run.py",
+          "line": 466,
+          "function": "_advance_graph"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 579,
+          "function": "next"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 556,
+          "function": "__anext__"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 857,
+          "function": "_run_tracked_task"
+        },
+        {
+          "file": "graph_builder.py",
+          "line": 915,
+          "function": "_run_task"
+        },
+        {
+          "file": "step.py",
+          "line": 253,
+          "function": "_call_node"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1468,
+          "function": "run"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1860,
+          "function": "_make_request"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1843,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 2245,
+          "function": "_recover_model_request_error"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1829,
+          "function": "model_handler"
+        },
+        {
+          "file": "_agent_graph.py",
+          "line": 1297,
+          "function": "model_request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1384,
+          "function": "request"
+        },
+        {
+          "file": "openai.py",
+          "line": 1477,
+          "function": "_completions_create"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 162,
+          "function": "__exit__"
+        },
+        {
+          "file": "openai.py",
+          "line": 255,
+          "function": "_map_api_errors"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "APITimeoutError",
+          "frames": [
+            {
+              "file": "openai.py",
+              "line": 239,
+              "function": "_map_api_errors"
+            },
+            {
+              "file": "openai.py",
+              "line": 1486,
+              "function": "_completions_create"
+            },
+            {
+              "file": "completions.py",
+              "line": 2952,
+              "function": "create"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 2087,
+              "function": "post"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1825,
+              "function": "request"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "_base_client.py",
+              "line": 1807,
+              "function": "request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1414,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1393,
+              "function": "_send_with_auth_retry"
+            },
+            {
+              "file": "_base_client.py",
+              "line": 1724,
+              "function": "_send_request"
+            },
+            {
+              "file": "_client.py",
+              "line": 1817,
+              "function": "send"
+            },
+            {
+              "file": "_client.py",
+              "line": 1845,
+              "function": "_send_handling_auth"
+            },
+            {
+              "file": "_client.py",
+              "line": 1880,
+              "function": "_send_handling_redirects"
+            },
+            {
+              "file": "_client.py",
+              "line": 1914,
+              "function": "_send_single_request"
+            },
+            {
+              "file": "default.py",
+              "line": 387,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "default.py",
+              "line": 115,
+              "function": "map_httpcore_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "ReadTimeout",
+          "frames": [
+            {
+              "file": "default.py",
+              "line": 98,
+              "function": "map_httpcore_exceptions"
+            },
+            {
+              "file": "default.py",
+              "line": 388,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 242,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection_pool.py",
+              "line": 224,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "connection.py",
+              "line": 96,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 125,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 97,
+              "function": "handle_async_request"
+            },
+            {
+              "file": "http11.py",
+              "line": 167,
+              "function": "_receive_response_headers"
+            },
+            {
+              "file": "http11.py",
+              "line": 200,
+              "function": "_receive_event"
+            },
+            {
+              "file": "anyio.py",
+              "line": 34,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_exceptions.py",
+              "line": 17,
+              "function": "map_exceptions"
+            }
+          ]
+        },
+        {
+          "error_type": "TimeoutError",
+          "frames": [
+            {
+              "file": "_exceptions.py",
+              "line": 13,
+              "function": "map_exceptions"
+            },
+            {
+              "file": "anyio.py",
+              "line": 35,
+              "function": "read"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 178,
+              "function": "fail_after"
+            },
+            {
+              "file": "contextlib.py",
+              "line": 162,
+              "function": "__exit__"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 155,
+              "function": "fail_at"
+            }
+          ]
+        },
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "_tasks.py",
+              "line": 152,
+              "function": "fail_at"
+            },
+            {
+              "file": "_tasks.py",
+              "line": 179,
+              "function": "fail_after"
+            },
+            {
+              "file": "anyio.py",
+              "line": 37,
+              "function": "read"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1407,
+              "function": "receive"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "ModelAPIError"
+        },
+        {
+          "type": "APITimeoutError"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "ReadTimeout"
+        },
+        {
+          "type": "TimeoutError"
+        },
+        {
+          "type": "CancelledError"
+        }
+      ]
+    }
+  },
+  {
+    "page": 16,
+    "status": "failed",
+    "seconds": 14.247,
+    "requests": 8,
+    "diagnostic": {
+      "error_type": "RunTimedOut",
+      "frames": [
+        {
+          "file": "run_submission2_current.py",
+          "line": 98,
+          "function": "traced_extract"
+        },
+        {
+          "file": "recover_first_ten.py",
+          "line": 278,
+          "function": "extract"
+        },
+        {
+          "file": "abstract.py",
+          "line": 842,
+          "function": "run_sync"
+        },
+        {
+          "file": "_utils.py",
+          "line": 108,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "_utils.py",
+          "line": 116,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "base_events.py",
+          "line": 725,
+          "function": "run_until_complete"
+        },
+        {
+          "file": "abstract.py",
+          "line": 623,
+          "function": "run"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 1498,
+          "function": "iter"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 4622,
+          "function": "open"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 768,
+          "function": "__aexit__"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 751,
+          "function": "__aexit__"
+        },
+        {
+          "file": "contextlib.py",
+          "line": 235,
+          "function": "__aexit__"
+        },
+        {
+          "file": "__init__.py",
+          "line": 4594,
+          "function": "_translate_cancellation"
+        }
+      ],
+      "chain": [
+        {
+          "error_type": "CancelledError",
+          "frames": [
+            {
+              "file": "__init__.py",
+              "line": 4577,
+              "function": "_translate_cancellation"
+            },
+            {
+              "file": "__init__.py",
+              "line": 4746,
+              "function": "open"
+            },
+            {
+              "file": "__init__.py",
+              "line": 1499,
+              "function": "iter"
+            },
+            {
+              "file": "abstract.py",
+              "line": 686,
+              "function": "run"
+            },
+            {
+              "file": "run.py",
+              "line": 656,
+              "function": "next"
+            },
+            {
+              "file": "run.py",
+              "line": 571,
+              "function": "_run_node_with_hooks"
+            },
+            {
+              "file": "run.py",
+              "line": 551,
+              "function": "lifecycle"
+            },
+            {
+              "file": "run.py",
+              "line": 670,
+              "function": "_stream_and_advance"
+            },
+            {
+              "file": "run.py",
+              "line": 466,
+              "function": "_advance_graph"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 579,
+              "function": "next"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 552,
+              "function": "__anext__"
+            },
+            {
+              "file": "graph_builder.py",
+              "line": 682,
+              "function": "iter_graph"
+            },
+            {
+              "file": "_streams.py",
+              "line": 37,
+              "function": "__anext__"
+            },
+            {
+              "file": "memory.py",
+              "line": 126,
+              "function": "receive"
+            },
+            {
+              "file": "_asyncio.py",
+              "line": 1936,
+              "function": "wait"
+            },
+            {
+              "file": "locks.py",
+              "line": 213,
+              "function": "wait"
+            }
+          ]
+        },
+        {
+          "error_type": "WouldBlock",
+          "frames": [
+            {
+              "file": "memory.py",
+              "line": 118,
+              "function": "receive"
+            },
+            {
+              "file": "memory.py",
+              "line": 113,
+              "function": "receive_nowait"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "type": "RunTimedOut"
+        },
+        {
+          "type": "CancelledError"
+        },
+        {
+          "type": "WouldBlock"
+        }
+      ]
+    }
+  }
+]

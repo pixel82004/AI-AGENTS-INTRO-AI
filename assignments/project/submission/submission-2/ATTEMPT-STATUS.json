@@ -1,0 +1,152 @@
+{
+  "status": "failed_no_meaningful_instance_update",
+  "complete": false,
+  "semantic_review_pending": true,
+  "baseline_commit": "cba3cbd997689789073df6ca694da86c43041c8d",
+  "baseline_snapshot": 59,
+  "model_requests": 8,
+  "process_pid": 7652,
+  "other_active_project_processes": 0,
+  "pdf": {
+    "path": "C:\\Users\\clane\\Downloads\\2510.13626v3.pdf",
+    "sha256": "661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7",
+    "bytes": 6947607,
+    "pages": 32,
+    "parseable": true,
+    "metadata_title_nonempty": true
+  },
+  "before_snapshot": 59,
+  "ingestion": {
+    "status": "failed",
+    "complete": false,
+    "accepted_facts": 0,
+    "extracted_facts": 14,
+    "written_rows": 0,
+    "counts": {
+      "papers": 7,
+      "models": 17,
+      "datasets": 0,
+      "trained_on": 0,
+      "results": 0,
+      "contested": 0,
+      "analyses": 10,
+      "computations": 0
+    },
+    "validation": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "grounding": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "elapsed_seconds": 932.392,
+    "validated_pages": 3,
+    "failed_pages": 13,
+    "deferred_pages": 16,
+    "rejected_facts": 14,
+    "total_pages": 32
+  },
+  "input_tokens": 69209,
+  "output_tokens": 8433,
+  "title_calls": 0,
+  "failure": null,
+  "row_diff": {
+    "papers": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 7
+    },
+    "models": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 17
+    },
+    "datasets": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    },
+    "trained_on": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    },
+    "results": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    },
+    "contested": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    },
+    "analyses": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 10
+    },
+    "computations": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0,
+      "unchanged": 0
+    }
+  },
+  "bundle_file_diff": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+  },
+  "after_snapshot": 60,
+  "counts": {
+    "papers": 7,
+    "models": 17,
+    "datasets": 0,
+    "trained_on": 0,
+    "results": 0,
+    "contested": 0,
+    "analyses": 10,
+    "computations": 0
+  },
+  "checks": {
+    "check_errors": 0,
+    "validation": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "grounding": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "target_paper_rows": 0,
+  "action_delta": 1,
+  "media_delta": 1,
+  "unrelated_instance_rows_unchanged": true,
+  "official_diff": {
+    "errors": 0,
+    "warnings": 1,
+    "findings": 1
+  },
+  "coverage": {
+    "total_pages": 32,
+    "validated": 3,
+    "failed": 13,
+    "deferred": 16,
+    "running": 0,
+    "unattempted": 0,
+    "accepted_facts": 0,
+    "extracted_facts": 14
+  },
+  "protected_unchanged": true,
+  "export_restore_verified": false
+}

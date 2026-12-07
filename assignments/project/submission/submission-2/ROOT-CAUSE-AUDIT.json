@@ -1,0 +1,496 @@
+{
+  "status": "audited_no_mutations",
+  "model_requests": 0,
+  "original_state_sha256": "30f843d63e0d22ad96f4031035baa226f06bab0254927ab0fb0cfb4edf27967a",
+  "source_closure_unchanged": true,
+  "pdf_hash_unchanged": true,
+  "metadata_title_present": true,
+  "metadata_title_length": 74,
+  "original_identity_header_matches": true,
+  "strict_candidate_header_helper_status": "strict_candidate_header_helper_rejected_not_used_by_original_runner",
+  "title_selection_skipped_because_metadata_present": true,
+  "validated_pages": [
+    8,
+    13,
+    14
+  ],
+  "retained_identity_payloads": 0,
+  "retained_fact_kinds": {
+    "dataset": 2,
+    "result": 2,
+    "model": 10
+  },
+  "pure_contract_rejected": {
+    "dataset": 2,
+    "result": 2
+  },
+  "missing_required_fields": {
+    "collection": 2,
+    "metric": 2,
+    "task": 2,
+    "benchmark": 2,
+    "suite": 2,
+    "embodiment": 2,
+    "value": 2,
+    "trials_reported": 2
+  },
+  "pure_contract_ready": {
+    "model": 10
+  },
+  "controller_rejections_overlapping": {
+    "unknown_trials_without_whole_paper_absence_audit": 2
+  },
+  "full_preflight_kept": 0,
+  "full_preflight_rejections": {
+    "fact_contract": 2,
+    "entity_alias_not_explicit": 10,
+    "unknown_trials_without_whole_paper_absence_audit": 2
+  },
+  "rejections": [
+    {
+      "index": 0,
+      "page": 8,
+      "kind": "dataset",
+      "error_type": "FactContractError",
+      "category": "fact_contract",
+      "fields": [
+        "collection"
+      ],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 308
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "check_fact_contract",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "page": 13,
+      "kind": "dataset",
+      "error_type": "FactContractError",
+      "category": "fact_contract",
+      "fields": [
+        "collection"
+      ],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 308
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "check_fact_contract",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "page": 14,
+      "kind": "model",
+      "error_type": "ValueError",
+      "category": "entity_alias_not_explicit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 58
+        },
+        {
+          "file": "ingest_preflight.py",
+          "function": "preflight_rows",
+          "line": 76
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "plan",
+          "line": 320
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "fact",
+          "line": 187
+        },
+        {
+          "file": "ingest_rows.py",
+          "function": "entity",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "page": 13,
+      "kind": "result",
+      "error_type": "ValueError",
+      "category": "unknown_trials_without_whole_paper_absence_audit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 57
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "page": 13,
+      "kind": "result",
+      "error_type": "ValueError",
+      "category": "unknown_trials_without_whole_paper_absence_audit",
+      "fields": [],
+      "frames": [
+        {
+          "file": "audit_submission2_current.py",
+          "function": "main",
+          "line": 57
+        }
+      ]
+    }
+  ],
+  "lake_bundle_and_original_ledger_unchanged": true
+}
