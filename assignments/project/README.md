@@ -26,8 +26,3 @@ uv run kdb --config working-restore/kdb.toml --kdb kdb history
 uv run okf-validate kdb --lake-config working-restore/kdb.toml
 uv run okf-ground kdb --lake-config working-restore/kdb.toml
 ```
-
-
-## Remaining work
-
-Incomplete corpus/fact-kind coverage; semantic review; broader grading-server/hidden-question acceptance; uncut multi-paper answer/refusal/highlight/save/check/history video; verified submission links/access; and separately scoped held-out incremental update/report remain outstanding. This publication preserves a usable partial fallback, not completed coursework.
