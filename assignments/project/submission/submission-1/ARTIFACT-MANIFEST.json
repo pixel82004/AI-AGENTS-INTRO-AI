@@ -1,0 +1,1474 @@
+{
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
+      "git_blob_sha1": "625449502ba4b4d7c229c6ccee42e3ec41cc780c"
+    },
+    {
+      "path": "code/.gitattributes",
+      "bytes": 75,
+      "sha256": "70212bb606c6905d1672e8526a9d3800151ed52c774f709e3662d501e930d320",
+      "git_blob_sha1": "ef0ff58e366647b3dc7861eef554bb5df9432601"
+    },
+    {
+      "path": "code/compose.yml",
+      "bytes": 907,
+      "sha256": "7e277a252e96df71207d752b79b168759f271ce255e655a881af3c920c0cfae4",
+      "git_blob_sha1": "a59ce888cd92a9f7a80527e67115c7b3689ebec4"
+    },
+    {
+      "path": "code/IMPLEMENTATION.md",
+      "bytes": 9689,
+      "sha256": "75879529ba3508ef0fffcc565c5901f1e3525de3005e787c09c312dbf1601407",
+      "git_blob_sha1": "eeae685b6b84f18d3d474de3b2a7c1f7f18d3645"
+    },
+    {
+      "path": "code/kdb.toml.example",
+      "bytes": 1981,
+      "sha256": "837e74bfd102810447761180fa5904ee3e58edbf280e1263859307e80ffc690c",
+      "git_blob_sha1": "5b179d074eb4d8cd98d07829e6db11d3c287d892"
+    },
+    {
+      "path": "code/kdbagent/__init__.py",
+      "bytes": 67,
+      "sha256": "7786217633d5cbc5486d49421e3697d0780063938b1632235725e4306ad04400",
+      "git_blob_sha1": "a1cfc6cc478967b0209bfa28df4e71e474c72b08"
+    },
+    {
+      "path": "code/kdbagent/analyses.py",
+      "bytes": 5295,
+      "sha256": "84a2332eb1f02d87cf6c02f3043eca474fcedfb9a12286b84d5fe001ab8d577c",
+      "git_blob_sha1": "85f131de536258395d0de511545242fc2e632d74"
+    },
+    {
+      "path": "code/kdbagent/ask.py",
+      "bytes": 23898,
+      "sha256": "cc2be1ac064fa86b6555718cabaf5621890a4f9c2ae385a6047fac1321fd0b73",
+      "git_blob_sha1": "50b4d7e8818e6bc3bc67be13ec355690024eea83"
+    },
+    {
+      "path": "code/kdbagent/candidate_reports.py",
+      "bytes": 9987,
+      "sha256": "43fc0f95c44e428b056798411e4d8e5ab51053fad817b61cdbd869ab29e5148a",
+      "git_blob_sha1": "0dcbbf4ab100f9919d080c55f9c665f9f24c7ef8"
+    },
+    {
+      "path": "code/kdbagent/citations.py",
+      "bytes": 4268,
+      "sha256": "ef5ebc2107faa0a6f962f8fe88f57d195b379e3216c860a8271c797c64b749e2",
+      "git_blob_sha1": "b0413ff84333e5773036241ac12fb0f71e791b78"
+    },
+    {
+      "path": "code/kdbagent/cli.py",
+      "bytes": 20596,
+      "sha256": "957c9ada610e05f83f1b567e1be02df74cd71a837753976e2e645496a95bceaf",
+      "git_blob_sha1": "ec66898bacc09399a7277cec453ad30f367cbf12"
+    },
+    {
+      "path": "code/kdbagent/display.py",
+      "bytes": 4433,
+      "sha256": "dd9dba9ec3ac91315b33c366bd6427f9c1ffd0f523a1b536c7685aab855cc4a7",
+      "git_blob_sha1": "de50a2e834ea12705c3e232f608c560c279b771c"
+    },
+    {
+      "path": "code/kdbagent/entity_selection.py",
+      "bytes": 3376,
+      "sha256": "d553aecbae392f8e4f2b18413caeded22d35bc5ef62cf33ce5a23cad4bf4b4e8",
+      "git_blob_sha1": "56042214f3ed979da64b890d625b78d302bc7c01"
+    },
+    {
+      "path": "code/kdbagent/exporting.py",
+      "bytes": 6321,
+      "sha256": "6334a8a35845f70ab8f8f4925722fb3c76519b839019ba675c889237a772a9b0",
+      "git_blob_sha1": "655dec943ab9d0b6376422430cb11b6ea77b8d9c"
+    },
+    {
+      "path": "code/kdbagent/history.py",
+      "bytes": 5592,
+      "sha256": "b72f22bc06012a3cfdc49dab92fa37187ce7531417130a5764ada4d3fd01f8e5",
+      "git_blob_sha1": "b9cd72e50935882646ae051dcc5792ff45a5a2b5"
+    },
+    {
+      "path": "code/kdbagent/ingest.py",
+      "bytes": 14679,
+      "sha256": "9cafcf2f863619154cd0913bbbc3bb22a0e0907552a03e501bb06770dda6b92e",
+      "git_blob_sha1": "533cd6bf7a8f265496a2fe956254a15d28a3f586"
+    },
+    {
+      "path": "code/kdbagent/ingest_budget.py",
+      "bytes": 1708,
+      "sha256": "57739049f1ccf4eb01d26cd48e98340856e96b54fe23896d88b3b61ce2ef707e",
+      "git_blob_sha1": "35b68679e25435915e5b4ef94f9a053782e14bb4"
+    },
+    {
+      "path": "code/kdbagent/ingest_candidates.py",
+      "bytes": 33593,
+      "sha256": "052520296efa9b443dc6649ca522e3bdb985c486f06ace87c69987f17c2e8aff",
+      "git_blob_sha1": "85c907a0302a0906a1b9ae3da859f342d8176782"
+    },
+    {
+      "path": "code/kdbagent/ingest_evidence.py",
+      "bytes": 8821,
+      "sha256": "84daf6f4d9948a677b04481e08db5b3c592530bb76356de460c572f92fdf7e3d",
+      "git_blob_sha1": "c820487351c3e67f2033ee1cb106ed0817fcf677"
+    },
+    {
+      "path": "code/kdbagent/ingest_preflight.py",
+      "bytes": 3588,
+      "sha256": "c7e0582f7d1d0631827377363db375f8bd4eab73d75c00d8cdc33bfe3f18027d",
+      "git_blob_sha1": "2884014f90ecc745c8458984dd32be6abbdf8a09"
+    },
+    {
+      "path": "code/kdbagent/ingest_prompt.py",
+      "bytes": 5562,
+      "sha256": "bce77e8881bca639efd1191ec5bfe49cfc95829b9a8b31bd3aac9ec05963fed8",
+      "git_blob_sha1": "31e899b399a2feeadd0d82d95fca89443ddc094d"
+    },
+    {
+      "path": "code/kdbagent/ingest_rows.py",
+      "bytes": 18265,
+      "sha256": "d657cd00ab9bf5eef91095e6445c86ae11a2580385ca48ae4c90e2a0e996879d",
+      "git_blob_sha1": "424d568b08b178168f396e783bce9ff46028d1ca"
+    },
+    {
+      "path": "code/kdbagent/ingest_staged.py",
+      "bytes": 13050,
+      "sha256": "2d9a9e78eb17458884c6f52ad2c29d913ccc0cb8a5443356ce864f71ae80c7fc",
+      "git_blob_sha1": "ca98c7985a01000f6e70f7ce20f4f2d2c808a736"
+    },
+    {
+      "path": "code/kdbagent/lake.py",
+      "bytes": 8600,
+      "sha256": "39d507d4dec37b63176338aa01935f99c5560bc663ab66632d1041bc3639e14b",
+      "git_blob_sha1": "f50d5baafe448dd135a4fcd0c1d5fbbc664a54be"
+    },
+    {
+      "path": "code/kdbagent/question_wire_budget.py",
+      "bytes": 7017,
+      "sha256": "fb6841c0eeb6d54191e0d840bcb0b72f4dfc4450992eb6b5dbdbce691c881f57",
+      "git_blob_sha1": "b2c7366b36e47988d4ce42b65f217c8e735ee6e5"
+    },
+    {
+      "path": "code/kdbagent/result_selection.py",
+      "bytes": 19014,
+      "sha256": "57329b4bd2954ba3aa735983be5e848873522c42305b967e013c3bb445993db3",
+      "git_blob_sha1": "b5523c5f39705a7c97ace10a99495fd357698049"
+    },
+    {
+      "path": "code/kdbagent/result_stages.py",
+      "bytes": 10790,
+      "sha256": "27b68f50fb2a6037d66f8ae3ff8bc2150400ee6118611a80a97c82584713c52e",
+      "git_blob_sha1": "478a7335ccd54433bcc455ab795aee20810fa598"
+    },
+    {
+      "path": "code/kdbagent/retrieval.py",
+      "bytes": 8518,
+      "sha256": "8ed05325ba54a650c4f490571fa4d97342a4b49c37f8c49d8588035fb4439d6f",
+      "git_blob_sha1": "e86c914fdecc6571d1bbfb2a96d61bbd259330ac"
+    },
+    {
+      "path": "code/kdbagent/staged_schemas.py",
+      "bytes": 3721,
+      "sha256": "df4a7850e26132525caff7f0dd84d79c2b01801daad58aed7edfd475d8f9e816",
+      "git_blob_sha1": "a81b1a08b5fffd02bf9f0f4467afa4226078dca4"
+    },
+    {
+      "path": "code/kdbagent/training_selection.py",
+      "bytes": 11041,
+      "sha256": "34a1d1675984b49896831fc067be06e1ddb2fa2d1f328073d2574e742b0d34b0",
+      "git_blob_sha1": "d81caaaa1fb9dfcbc64db5d57d5ebf5f34dac52e"
+    },
+    {
+      "path": "code/pyproject.toml",
+      "bytes": 800,
+      "sha256": "7573227a93ab62308edda2643622923739b09cf5d59fad83819ad70c54eda899",
+      "git_blob_sha1": "e1ed0c275597ec1e77340c83cb4a4ea4baa7d676"
+    },
+    {
+      "path": "code/README.md",
+      "bytes": 7660,
+      "sha256": "c02dab0b063919f1018df6a405ad847c3d2681688b36396e8f3d22f4d54b969d",
+      "git_blob_sha1": "30b8d223f975f73f73a6e895a4d5e50395094834"
+    },
+    {
+      "path": "code/tests/test_candidate_reports_safety.py",
+      "bytes": 5308,
+      "sha256": "fbba1b9c0ae6d27367ad0b4ea45dbc8d3f74b1870fe6202c22194695ff622326",
+      "git_blob_sha1": "82cbfe9421d157d6eb72da99462f5cabc9e9d62c"
+    },
+    {
+      "path": "code/tests/test_cli_features.py",
+      "bytes": 12612,
+      "sha256": "bdf64c2efdd0bdbb923ab3677047d39c77e1127837da7447484b2ec166cb6c11",
+      "git_blob_sha1": "1631972b84a5e326aed23fc9eea9f71b17e1dd25"
+    },
+    {
+      "path": "code/tests/test_entity_roles_cli.py",
+      "bytes": 7606,
+      "sha256": "322fb8c4f96ce5828af1264e1d9e0d3f4c26e7caa1f3eb34b7b8e36e295547e9",
+      "git_blob_sha1": "3968344943ffb1c0531daa4d10615fe2714a45f2"
+    },
+    {
+      "path": "code/tests/test_entity_roles_ingest.py",
+      "bytes": 14076,
+      "sha256": "524dfaed48c185bb6ba7dd3262f5da7e4d3b29157ecb3f726a40daa53de91dde",
+      "git_blob_sha1": "44360d995b144310c699bbc8724c38af380e1241"
+    },
+    {
+      "path": "code/tests/test_entity_selection.py",
+      "bytes": 4753,
+      "sha256": "8d7e8ab8aeddd758a399cf5aac18db943615ef8832c4366f801c3d96e2f675a1",
+      "git_blob_sha1": "bae73357cdff1d9877bdd5dd20dbeb4fa87da926"
+    },
+    {
+      "path": "code/tests/test_export_portable.py",
+      "bytes": 6647,
+      "sha256": "eefe5a63aa7a0ce8d5504b3bdfdc0cc3124408f153d3fd642857205ef8cc3a05",
+      "git_blob_sha1": "bf981a3847eaa5f6d712f722d9136177d5351cec"
+    },
+    {
+      "path": "code/tests/test_incremental_pipeline.py",
+      "bytes": 5762,
+      "sha256": "b047cae8e602a4a4c9edd6326c3a389a6898f75cabdd0df64cbef6901a4d5443",
+      "git_blob_sha1": "d663a6c7a61c640f4300148bf71eb28bd57fce95"
+    },
+    {
+      "path": "code/tests/test_ingest_candidates.py",
+      "bytes": 17014,
+      "sha256": "726fb939f05808d2fd4a83b302a70ff455334da52bd0a41a77b043afe031e528",
+      "git_blob_sha1": "e6d0da51b8a8ebbcc826d1c12853206bc791e916"
+    },
+    {
+      "path": "code/tests/test_ingest_candidates_cli.py",
+      "bytes": 8345,
+      "sha256": "c741748ca9ed78456c202f433f3b0167669e25d96bfa06728f342952ff0c1d15",
+      "git_blob_sha1": "ece2da0d66074b48394c818b348602d353169dc7"
+    },
+    {
+      "path": "code/tests/test_ingest_document_context.py",
+      "bytes": 2870,
+      "sha256": "537184fdd06b201ed3dabd07e36ab82f270c7edca66f09581d7105ae8650e3dd",
+      "git_blob_sha1": "2e097622f3b966d9a367a722c61a6a4937401312"
+    },
+    {
+      "path": "code/tests/test_ingest_options.py",
+      "bytes": 11122,
+      "sha256": "4ec57ea5ee3b89216ccd5527f8a53f4a9260b74af06bdcc3fb9c53c931360435",
+      "git_blob_sha1": "c91ee8b7cd73492887ce3bca5eb33c3cc3903acb"
+    },
+    {
+      "path": "code/tests/test_ingest_options_cli.py",
+      "bytes": 4180,
+      "sha256": "a2b3acd1df7659cc079e6c6ca13a3c033503293073af55da67607d325b5da19a",
+      "git_blob_sha1": "a89ce4dcb4a138cad0136954991f447f7402e593"
+    },
+    {
+      "path": "code/tests/test_ingest_pipeline.py",
+      "bytes": 10549,
+      "sha256": "0a4c2ebb5cae1b63b67f54cb7259498dbf5fde58c6e344ef27f4c0ab51c492e8",
+      "git_blob_sha1": "bbc9d3ba1553297dee343cda110e2fdd6fce8390"
+    },
+    {
+      "path": "code/tests/test_ingest_preflight.py",
+      "bytes": 9945,
+      "sha256": "32d4e35b8ee2a111a8e7bed0903a11cc99c3b08e789e190d52911c2150bb6168",
+      "git_blob_sha1": "ce26004663351a281759e73b161e0c76a33fe348"
+    },
+    {
+      "path": "code/tests/test_ingest_prompt_bounds.py",
+      "bytes": 1832,
+      "sha256": "94f4a78c9b2ad7e4c2ea37175c30b4d5d5739575a71e71b11254bedcd24c96c8",
+      "git_blob_sha1": "7d157ee84698560d6ce2eb3b95e24825141dec5d"
+    },
+    {
+      "path": "code/tests/test_ingest_regressions.py",
+      "bytes": 12559,
+      "sha256": "565b62574a31427342c8f1c25f96d0a8e890aefca688b97b760b7cc2350d450f",
+      "git_blob_sha1": "2b97dbb46c2557305700574ac1322fd291752910"
+    },
+    {
+      "path": "code/tests/test_ingest_staged.py",
+      "bytes": 10543,
+      "sha256": "43587b1a760c0f07e8f024ca4e8219b752552ddc3ffc560a5d52d88a4047e6c5",
+      "git_blob_sha1": "44744c41b9969a6c027fab08a6e216ff909f8314"
+    },
+    {
+      "path": "code/tests/test_m6_grounding.py",
+      "bytes": 12258,
+      "sha256": "52358f8e118f8d2befc9368d78e3ca824c5819c4479ab088e717354e27b8b42a",
+      "git_blob_sha1": "04f68c13c71a2798c2444b7bfc8397d3a99a2d6b"
+    },
+    {
+      "path": "code/tests/test_question_agent.py",
+      "bytes": 13642,
+      "sha256": "10e16a41f4a331b611e1e1ddacc396ccd9c9a71fa7f109a1ab71d63ee9ff81fd",
+      "git_blob_sha1": "d496bb5876b37f56666287a03e0b806e70695f9e"
+    },
+    {
+      "path": "code/tests/test_question_contract_fix.py",
+      "bytes": 3287,
+      "sha256": "8bb35a49a4e214e10d6367bf2b9365245eacad9b7e593b69af0326d0477ebeb1",
+      "git_blob_sha1": "8e04ee523170f991a7372748382b5af4c7920157"
+    },
+    {
+      "path": "code/tests/test_question_diagnostics.py",
+      "bytes": 994,
+      "sha256": "064c0ab4b2acaf611640b206ee048efdefeb2cbc4545c50ec03b825dcf6c4f91",
+      "git_blob_sha1": "c5578e8337f3c38e1f90757adcae57d0c8ed0ee0"
+    },
+    {
+      "path": "code/tests/test_question_refusal_protocol.py",
+      "bytes": 6329,
+      "sha256": "2084af60a2f838df5ede73e4785d76637485d460ad200dfa44bd815499ee5223",
+      "git_blob_sha1": "4e0da7c744080c4fb846b12c7f6b2d24a20bb3fe"
+    },
+    {
+      "path": "code/tests/test_question_sdk_diagnostics.py",
+      "bytes": 1398,
+      "sha256": "7335ab64ff3c2d0cfd473c14f325ad759788d31cb587b3ce646daf99caa317d9",
+      "git_blob_sha1": "b18f3ff9f2f3605b3842e087f030bffa4e102e93"
+    },
+    {
+      "path": "code/tests/test_question_wire_cli_integration.py",
+      "bytes": 13362,
+      "sha256": "f67996d4592ba1c9a7bdc48dd802e5248fb4f76253aaf1626235d041fe7d7e85",
+      "git_blob_sha1": "5421bb8b0cfedb1fe1a4f2645201a29a5cc8a736"
+    },
+    {
+      "path": "code/tests/test_result_candidates.py",
+      "bytes": 12937,
+      "sha256": "1283a55a5f09ed1737577515f27457ea430d8cc63e8f9a0de73c90ba73e47f9c",
+      "git_blob_sha1": "fbaf802970ef7105df0cf009323ad0b563dd6ae1"
+    },
+    {
+      "path": "code/tests/test_result_candidates_cli.py",
+      "bytes": 3032,
+      "sha256": "863c01d5e620a1353f2d6e775eb0d3fe82376432b672a0b9561cfb703abceaa8",
+      "git_blob_sha1": "c8e59c6cb47ca14df4fb96082c30efdc59d21bb5"
+    },
+    {
+      "path": "code/tests/test_result_candidates_numeric.py",
+      "bytes": 8186,
+      "sha256": "7e67ede20f6b6e8b2b567b6628f50c5e27e5068262da6cc958fcc9bb8c87c53f",
+      "git_blob_sha1": "bb0f58a3d54f70d742aa2997d900556895c8e2fc"
+    },
+    {
+      "path": "code/tests/test_result_candidates_safety.py",
+      "bytes": 13498,
+      "sha256": "ba1c532e7605d04802ad604af646ead24025ebf7f7f8522f6b785ca9686c1e3d",
+      "git_blob_sha1": "a2902314707d37a0430210b86d9f19e3071c80a1"
+    },
+    {
+      "path": "code/tests/test_result_layout_schema.py",
+      "bytes": 1891,
+      "sha256": "f67de1a92a2a4586980ef8c0b60902215b905e7d2a1786ea5120fa3dc6368544",
+      "git_blob_sha1": "608d330e5ff94a45dc32dabc297a307734969c14"
+    },
+    {
+      "path": "code/tests/test_result_stages.py",
+      "bytes": 9404,
+      "sha256": "54d122e10ed3957030dea4526b53f599ad4ef4a7e1ade90c0504d652695be1fa",
+      "git_blob_sha1": "2abc2f430ef44a8339c9643f4233d1d582cee5a9"
+    },
+    {
+      "path": "code/tests/test_result_stages_association.py",
+      "bytes": 3914,
+      "sha256": "fa9043ecc1dbf52a7d95265c158a3bae486bc232c5a6a190a75dfa58f99b7b7f",
+      "git_blob_sha1": "31979851d891b6fa80428f5af4992e0656da9cd1"
+    },
+    {
+      "path": "code/tests/test_result_stages_cli.py",
+      "bytes": 4365,
+      "sha256": "5afe191fe7be3c338afe2130481737356f228b228bbdbdf25961ef3fbc17e13f",
+      "git_blob_sha1": "b9598f65e78155e760b4c5f618a2cc1c93547098"
+    },
+    {
+      "path": "code/tests/test_result_stages_safety.py",
+      "bytes": 9293,
+      "sha256": "d247bd12d2b30c498cdfe2b93a52f6aac6cf1f2e9816c1401c13c96e2e8a9672",
+      "git_blob_sha1": "037c0decfc460d796209c87f823a5a2c3cfc395a"
+    },
+    {
+      "path": "code/tests/test_starter.py",
+      "bytes": 20426,
+      "sha256": "7d1a7ecbdf95d98be3579c8a159ea7a8a2273bbc8045b1bfa3ae1b797847bf96",
+      "git_blob_sha1": "3f9d77c0ef416a1f90df460d1fcac8aa7653e455"
+    },
+    {
+      "path": "code/tests/test_training_links.py",
+      "bytes": 12695,
+      "sha256": "9e72304e72a8109f29858ac92da1db33299204208439ed7309da55c3764b9978",
+      "git_blob_sha1": "ada86f88fdcd23e19c50b2de83a5ddb25a7b9643"
+    },
+    {
+      "path": "code/tests/test_training_links_cli.py",
+      "bytes": 3458,
+      "sha256": "2358f9628e8ff1656e05def3e05869228c4abb5efbd2aa4efc57832304db5a82",
+      "git_blob_sha1": "caa70c9a23481ec24faf68325b58bf8cd626ecde"
+    },
+    {
+      "path": "code/tests/test_training_links_safety.py",
+      "bytes": 11064,
+      "sha256": "46ddec23bfe7264a804765f8fc34d57d772fbcaba0eb05633d1213c344fbd362",
+      "git_blob_sha1": "aa2de82996410b1c231013d8c58f8b5aa53a233f"
+    },
+    {
+      "path": "code/tests/test_training_prompt_contract.py",
+      "bytes": 1895,
+      "sha256": "c702facb4480f16fc0e548a28593243118ff1b5bbc1c06e68f7d561f46120d07",
+      "git_blob_sha1": "8dddfb2bb1f4381d07d634f26b7de0e6c9184ef4"
+    },
+    {
+      "path": "code/tests/test_training_source_order.py",
+      "bytes": 2078,
+      "sha256": "a2eb16c02c9a9b1cddecb2f8a61a8de076b5955db374cc95968f8621c8d7cac7",
+      "git_blob_sha1": "59c640cd3ee5a38b521459280bec4602c68a7c72"
+    },
+    {
+      "path": "code/tests/test_wire_budget.py",
+      "bytes": 6261,
+      "sha256": "222cbfddaaec072c49122c165189e271ae55739fbdeaff3084a1a02d3e53c35a",
+      "git_blob_sha1": "07e2add4f7cac1d9234c54f78205c42f55e840a8"
+    },
+    {
+      "path": "code/uv.lock",
+      "bytes": 332174,
+      "sha256": "16c547013c9e0ad5f4aac72d66cfdda16b3eac761e1b6b8a25c25f06f988cdb4",
+      "git_blob_sha1": "403069c760dc8103dc7070e228e5589c19813bc7"
+    },
+    {
+      "path": "kdb/annotated/2112.03227-c8ad4741782f.pdf",
+      "bytes": 2085895,
+      "sha256": "3a5ff7869bc16b57666548e207e4d9d6a8bcb7e280cd80ed90348c93067004a7",
+      "git_blob_sha1": "60ec7251bdc7db44ab0f5babd5198e9159027297"
+    },
+    {
+      "path": "kdb/annotated/2112.03227.pdf",
+      "bytes": 2082592,
+      "sha256": "2ec03acc513f3091cd2d65c51af796aa57ca356336ad76aab5b2070cdb90db0c",
+      "git_blob_sha1": "559936fa8e1fda4bd4d0175e4644cb4e709d378e"
+    },
+    {
+      "path": "kdb/annotated/2212.06817-81efe669c8fa.pdf",
+      "bytes": 14639598,
+      "sha256": "f00b54842ba2d176235e026def5f26d149845bef2218b8ee10475777565bf4fa",
+      "git_blob_sha1": "9094e5797791cb79055bc4210dbafdaebeac0688"
+    },
+    {
+      "path": "kdb/annotated/2306.03310-ff7d943e2eb3.pdf",
+      "bytes": 37401164,
+      "sha256": "7716624722cb0d9dde6d12354bb77a74d35ca2f5083c46bd2039781dd9a5341c",
+      "git_blob_sha1": "dca1c9b1e03bf20ab318ef4ba4f115f2e01f2098"
+    },
+    {
+      "path": "kdb/annotated/2306.03310.pdf",
+      "bytes": 37401701,
+      "sha256": "951cdcfac3ca615aea9671d97859dee05eda9510550cd559332a5044b13ad066",
+      "git_blob_sha1": "b1ec975bdc3cdf2518893de9e3511db38c0be282"
+    },
+    {
+      "path": "kdb/annotated/2307.15818-0a62dc36bbbf.pdf",
+      "bytes": 15635942,
+      "sha256": "4083f627c947682284aa36a79d8fa7c0212cbc84b4c26fc63f7382c90ea309ae",
+      "git_blob_sha1": "0b42f83621bb8bea9eb17a26c8272e44fa429355"
+    },
+    {
+      "path": "kdb/annotated/2307.15818.pdf",
+      "bytes": 15635099,
+      "sha256": "8cc3a82ad7baa76db21dd2205eddaae73d6565b3bb35e1210f2c20480c966b5c",
+      "git_blob_sha1": "9f3ca6afef19522123711f679306fc64790b676c"
+    },
+    {
+      "path": "kdb/annotated/2308.12952-aa5fdac48bf9.pdf",
+      "bytes": 3241233,
+      "sha256": "4574f88925a60e68987945ee9f0f90e21f8c22a2235dbdad32563dd24df764c5",
+      "git_blob_sha1": "cdee05ccb28a6b0f631c56b760fd7afa57fae02b"
+    },
+    {
+      "path": "kdb/annotated/2308.12952.pdf",
+      "bytes": 3240891,
+      "sha256": "700bb24df4bc8a76505cde0bd68b231b3b8ed489d874d7f9d56fa4c0a2fab7db",
+      "git_blob_sha1": "4a2eea55222f40efdcb7ca689c9e015ed37f6d73"
+    },
+    {
+      "path": "kdb/annotated/2310.08864.pdf",
+      "bytes": 3994989,
+      "sha256": "9ab1d27a3dc8e40fa5eed101c5f6a6812b3b39a35e12a2cbc07755b96cf105b2",
+      "git_blob_sha1": "f3651a1d742bf9702416fdf6c952988cf854801b"
+    },
+    {
+      "path": "kdb/annotated/2403.12945-9e40a9c934ce.pdf",
+      "bytes": 9683922,
+      "sha256": "6bcead793b7c1a69fde88bbd4e15faf1a7ee54cfd3d2a7bb162c56f5e3081a30",
+      "git_blob_sha1": "e7bf43e25d8031ed02329e4ea60aa98673e367dd"
+    },
+    {
+      "path": "kdb/annotated/2405.05941.pdf",
+      "bytes": 10049136,
+      "sha256": "0560a5b8681f6ba764a9971f926625d45579ff85c3cbdd0d9e48fc18545f819d",
+      "git_blob_sha1": "fc8c261a1a62a11c984bd5ee4d2698c2d2af8ab3"
+    },
+    {
+      "path": "kdb/annotated/2405.12213.pdf",
+      "bytes": 3651106,
+      "sha256": "e87de16902871537037dab4933076fe4e1eb58c2f30007731e3b9a981bc9a620",
+      "git_blob_sha1": "0209e066909684010c97279d9765c7b4b647cd77"
+    },
+    {
+      "path": "kdb/annotated/2410.24164.pdf",
+      "bytes": 7898317,
+      "sha256": "5c579438b226d4b6b6afefcc5054f60d959316195ab522492d4e92144e49c0a6",
+      "git_blob_sha1": "09403dfcea3b1313f322cc39e5bf8095fad18a28"
+    },
+    {
+      "path": "kdb/annotated/2411.19650-49c16f57e577.pdf",
+      "bytes": 14978861,
+      "sha256": "7bf9c53fe0910195923da2960237b1f8dab6f72a1eae213551a740fe807dba0a",
+      "git_blob_sha1": "3df4d53773eb5fadfb5a610fcbffea1b4ef39a44"
+    },
+    {
+      "path": "kdb/annotated/2502.19645.pdf",
+      "bytes": 26977438,
+      "sha256": "182c087084305c0daf3f65f5d3f487f7de7d8bc9828b39e80ff141b68e6f78b1",
+      "git_blob_sha1": "3a1719d4c9b023b477191a3e5bfa71b9d9c7f72c"
+    },
+    {
+      "path": "kdb/annotated/2510.13626.pdf",
+      "bytes": 6957092,
+      "sha256": "eb553b27d6578505d5af0f14cad7c6e3e094fcb97a5db5c4ffe69c899b25ae46",
+      "git_blob_sha1": "e18ef2a269703bbd7fcddc56a4f2f71302770e48"
+    },
+    {
+      "path": "kdb/index.md",
+      "bytes": 332,
+      "sha256": "056ea54377ef1f7c64c3b93fac1d837e5a5bff45dcd668f385a7ae93fab1f51f",
+      "git_blob_sha1": "c2a05890ad98940059d7fdcf8350ebee4673d2f5"
+    },
+    {
+      "path": "kdb/log.md",
+      "bytes": 1124,
+      "sha256": "463e7797bae8c32d1ab816c9015c2c8a38e45262b6d7c5240fb861f21e3a2bcc",
+      "git_blob_sha1": "4ea500a5c8f1e5f6528b34569b809ebe9f2195a7"
+    },
+    {
+      "path": "kdb/ontology/core/classes/continuous-joint.md",
+      "bytes": 300,
+      "sha256": "a93e8ba7c68b1759c43c2088fb3b1b0a70392ad2d7291403714b118c4426766a",
+      "git_blob_sha1": "5cef03c5dfbafa6fe664ad783e63c727a081bf95"
+    },
+    {
+      "path": "kdb/ontology/core/classes/fixed-joint.md",
+      "bytes": 304,
+      "sha256": "50642708a3f00537f1a8225abadad822a356905f4bc90500263a1e3ebb0ce757",
+      "git_blob_sha1": "586467069756930d372e03ff1a4b9f8652e26492"
+    },
+    {
+      "path": "kdb/ontology/core/classes/floating-joint.md",
+      "bytes": 302,
+      "sha256": "39330dce2cc33a46b24d525e31ebf6853c464e64f79af2adb4c0ac8e03e4778a",
+      "git_blob_sha1": "d887af219c927bb519f2a5d825357636630523a4"
+    },
+    {
+      "path": "kdb/ontology/core/classes/planar-joint.md",
+      "bytes": 333,
+      "sha256": "a19074a9dbc1dae5c3ee8416270e811f8370bceaf6cf9ec44c5955779b0ec6d0",
+      "git_blob_sha1": "eda741c173b5ecd2d0c0b3f170ac646dfc74b909"
+    },
+    {
+      "path": "kdb/ontology/core/classes/prismatic-joint.md",
+      "bytes": 312,
+      "sha256": "75352572375934708ca9b98c525376479f858e5573683e3c3f5da356dce43585",
+      "git_blob_sha1": "deceb5d850b9debd7f77e6b229b5ae027aac04e9"
+    },
+    {
+      "path": "kdb/ontology/core/classes/revolute-joint.md",
+      "bytes": 311,
+      "sha256": "0be2b785a93861b3f291a257fe3934eb94ba5ea595cf1a525a4ea82e9c78b141",
+      "git_blob_sha1": "090df93ae85f6bb08ae358675cf566feadc2a567"
+    },
+    {
+      "path": "kdb/ontology/core/index.md",
+      "bytes": 1317,
+      "sha256": "8c4ace56b91e250a179be03f93ec96c9ddd616caf7afecdebfe061e19de467ad",
+      "git_blob_sha1": "8794346c75dedca789d1ecf893ce59f28a1edd8f"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/actuator.md",
+      "bytes": 355,
+      "sha256": "8b906093ef50528a054641a73c05b9f64c3a9b309b46a9cbe1b07199362739c2",
+      "git_blob_sha1": "3aaf5c0c4a34751370a88f7a847a5885c41348cf"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/document.md",
+      "bytes": 461,
+      "sha256": "10783e953155da9d9a709d0f3b5a7fcc7f7362c17ce4446aef2c7b3457dcda8f",
+      "git_blob_sha1": "6a4caacaf8468bbafe4e125f6de0e2050ad42586"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/gripper.md",
+      "bytes": 291,
+      "sha256": "06789df45b722fcb668f1a7eee6880e40cc4b77d49b695cb717149c1380cbe26",
+      "git_blob_sha1": "21fc9a3e78f53fa70c8b2b7c4030c7f7e39320ca"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/joint.md",
+      "bytes": 571,
+      "sha256": "37544317234a180aa914a3ebf8ceda736b660b89b4de53a331ac852b2ccbdecb",
+      "git_blob_sha1": "fed458b5406c3dc9cca5000de214524e5663dbbd"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/link.md",
+      "bytes": 371,
+      "sha256": "c64252aeb8e9e1fe4ffb6f8feee105321ee4bbaac1bd1493b248f704fd3b24aa",
+      "git_blob_sha1": "d469a6916e39954e995bf4811704380b7326255d"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/media-artifact.md",
+      "bytes": 413,
+      "sha256": "5aae123613d89edee1cd0cb8f4b813a47e734cd6ac97f5a265b9991381eb054f",
+      "git_blob_sha1": "68c01882c3987ca8f66ac491c250114b58526521"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/observation.md",
+      "bytes": 388,
+      "sha256": "e4b263da6a0a2b57b82419372c5a0ff36e4253ea00867a55f447a0b8631ef0f7",
+      "git_blob_sha1": "51ddd78226bcf35d43d9b01adaf51a2856293b82"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/robot.md",
+      "bytes": 319,
+      "sha256": "1aabc81ffbd9d51cbf3046e6c308a8e11369fe79c7de50862dade6490b622553",
+      "git_blob_sha1": "56a0ae8e66c9eb2d598858f65344012c11679e9b"
+    },
+    {
+      "path": "kdb/ontology/core/interfaces/twin.md",
+      "bytes": 320,
+      "sha256": "a72111d1ef3238ec8309bdd0d50aaf5842b8c0bfaf93f200b3c5ac39c555f252",
+      "git_blob_sha1": "2bead7e226311e6526ef079c9d4533695c37716d"
+    },
+    {
+      "path": "kdb/ontology/core/ontology.md",
+      "bytes": 283,
+      "sha256": "df364cda5b18f6fefe9d54bf5545096b78247ba636eadcc928e7a2d22caba0e5",
+      "git_blob_sha1": "ffe43787b3db38ef989ff367dcb2b47dbd3d68cf"
+    },
+    {
+      "path": "kdb/ontology/core/properties/aliases.md",
+      "bytes": 216,
+      "sha256": "109bdacb05c2d68cefed1e8f8ee66ab50001f33838ea2445b03275954855488a",
+      "git_blob_sha1": "a6aee2f947f51c294c7581473d978cec34239b22"
+    },
+    {
+      "path": "kdb/ontology/core/properties/angle.md",
+      "bytes": 274,
+      "sha256": "139544f7ca04d4d31a14d06934456f5f34f24a0ac86b3f863783c6e9581cc9db",
+      "git_blob_sha1": "41f1c63239207137d59bb6483699435966f75f93"
+    },
+    {
+      "path": "kdb/ontology/core/properties/description.md",
+      "bytes": 234,
+      "sha256": "97a76d748078cde79203537b19059b42a8e59a4c66a92ae73fbffdcc5f24a759",
+      "git_blob_sha1": "0b8fae5766c73794ae9bbabaedbe51e449e01627"
+    },
+    {
+      "path": "kdb/ontology/core/properties/evidence.md",
+      "bytes": 295,
+      "sha256": "a696fd6e15321d4e21a5af183465e64beb111786e6385ed72beba9430ea00a90",
+      "git_blob_sha1": "006f42e612b7afbc52882f397ba1d021c28da358"
+    },
+    {
+      "path": "kdb/ontology/core/properties/length.md",
+      "bytes": 284,
+      "sha256": "f95ede873faa6a6dc9fd6c75742257d262aac6b2dcf1a7aeb4253f553b7d4e5c",
+      "git_blob_sha1": "fe8fb55f93ec8b80a4e11915282440ce2f0ec949"
+    },
+    {
+      "path": "kdb/ontology/core/properties/mass.md",
+      "bytes": 281,
+      "sha256": "5caa2f228471b8c72f9e416fd6e6435ba9953432aae14e66986130c9d9c8a4d6",
+      "git_blob_sha1": "0d07d5dd9f0bc406d9756f3b037fd46aea30ece3"
+    },
+    {
+      "path": "kdb/ontology/core/properties/media_type.md",
+      "bytes": 257,
+      "sha256": "9d098e89ee75774532dac5aa2c82a3837ef40d02c4346161ec7d91f72fb0585a",
+      "git_blob_sha1": "ee1e4c7405aff0e3bc490a7b37da37653068e8ca"
+    },
+    {
+      "path": "kdb/ontology/core/properties/sha256.md",
+      "bytes": 280,
+      "sha256": "349ef3e20e754d949ea21bb82acc073478b79b4906ff9510983f6af28333a61f",
+      "git_blob_sha1": "80779024c3374c5d03aacfb640a2057f7d1562cc"
+    },
+    {
+      "path": "kdb/ontology/core/properties/title.md",
+      "bytes": 247,
+      "sha256": "bb42d2dedddbe04d9354a025dd3b00743dad766caa2588e287d7f481d97aedc3",
+      "git_blob_sha1": "a8b3392e08f7432673e4030a3bae1e34ebaab559"
+    },
+    {
+      "path": "kdb/ontology/datasets/collection/human-collected.md",
+      "bytes": 633,
+      "sha256": "8c59bcc9559ab8ce2603628cd21b7462ea7d6e4ae6dbdb56a391d7fdff166116",
+      "git_blob_sha1": "d5d05e3d2fbfe3bf45b38d665212f902d3cd489e"
+    },
+    {
+      "path": "kdb/ontology/datasets/collection/pooled.md",
+      "bytes": 633,
+      "sha256": "ee9ffb523c20b49d9d7e11270821a07561466c08a1c5566b3a04ad2c49b6c007",
+      "git_blob_sha1": "78fba23f278577d88ac5bf1efd7746eb9c391966"
+    },
+    {
+      "path": "kdb/ontology/datasets/collection/programmatically-generated.md",
+      "bytes": 786,
+      "sha256": "801c3f512707177dbe4620b9e2f8eaf904a5165c0d5b2a050a3204403e37672f",
+      "git_blob_sha1": "8780827d04bd7e7d1b9ca56d3e832491469eee70"
+    },
+    {
+      "path": "kdb/ontology/datasets/collection/simulated.md",
+      "bytes": 684,
+      "sha256": "a64f29ce14a525f22fdbd965433816561f5b6a52c96c2cd42d1b3d6dcb8ca8ae",
+      "git_blob_sha1": "fc305d077425f9b7001906f00e2e7a7ffb2010e5"
+    },
+    {
+      "path": "kdb/ontology/datasets/index.md",
+      "bytes": 491,
+      "sha256": "9b7e740b33a186090d4f04a17f1cd7d1d5f844851374539384dd1a683861c0c9",
+      "git_blob_sha1": "0df2805d6938eaea60445ff8a597f3dd31bc1316"
+    },
+    {
+      "path": "kdb/ontology/datasets/ontology.md",
+      "bytes": 262,
+      "sha256": "01dc168b103f2ff1fc7f34a82c9a64d792d556d9f55b9387401b02241cd60f8c",
+      "git_blob_sha1": "c62bbb23ef754c721bf7ca5bc2db779e4ce02d0a"
+    },
+    {
+      "path": "kdb/ontology/datasets/roles/co-training.md",
+      "bytes": 640,
+      "sha256": "80200b499b94ddcccb651381db5a319d7c27d5cf26d916d2a84e6525fc9ead9c",
+      "git_blob_sha1": "d9f05e8e6096f1e576873cc053833ea9508b7b3e"
+    },
+    {
+      "path": "kdb/ontology/datasets/roles/fine-tuning.md",
+      "bytes": 721,
+      "sha256": "7203ea64ccab75272e0cd3e2f9efdb0fd967586f45be383f6fbf3e57858b7d94",
+      "git_blob_sha1": "fc5fda7bbc62932f4b4d87afabf27f5a1e6c66a7"
+    },
+    {
+      "path": "kdb/ontology/datasets/roles/pretraining.md",
+      "bytes": 717,
+      "sha256": "67a6d968a2bfd913c08748ce27368d94d5eefff486d6bbbab4f392c34f6ce8c7",
+      "git_blob_sha1": "84855e18ac356c4e7eaf4353eadc399b4a3456fa"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/calvin.md",
+      "bytes": 668,
+      "sha256": "1a1a061b48913caeb48858bfb38fb6cd794fb697cb60472a4e6c3d2e64e27729",
+      "git_blob_sha1": "e1d8138cf6de3d32d060fc23a78bc64835069dde"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-90.md",
+      "bytes": 619,
+      "sha256": "e184a3c5eb64d08dd447c520b1e59574fe237ddd68e9eb363f93f6a7b204d981",
+      "git_blob_sha1": "8dc8b66a38c0749e3594269700f5b96f93bc6c70"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-goal.md",
+      "bytes": 671,
+      "sha256": "7b6cdb95f7b05010b1c46d902e5b6a9f2ea91001f62050b84e53ad5792ee1b8f",
+      "git_blob_sha1": "ed5536261e5479d8ee698234ff7b79370aea3c80"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-long.md",
+      "bytes": 716,
+      "sha256": "2da7467b60f249c170c15af1301da6a529255ae079b64ec861ef083e6ffed858",
+      "git_blob_sha1": "4b115d84ee2ca8814b97efdd0e246f14b1bde514"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-object.md",
+      "bytes": 643,
+      "sha256": "c1776023bd971e519f86aed600c91c847363a80fa20db706387c183e202af322",
+      "git_blob_sha1": "6c43492854ee14d0550f67d65ab87635b7e12046"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-plus.md",
+      "bytes": 652,
+      "sha256": "22407ba7a497adc92f55ac894d822daf472dcd3ad705cf43055bc91be499abf1",
+      "git_blob_sha1": "f7754fd56c91671155863d4c5ac4595e25313d32"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero-spatial.md",
+      "bytes": 690,
+      "sha256": "f921a51f7c382fed6d4d4aeec48ffa254ce71b68eb1c7675f9ab3f92158ba7b3",
+      "git_blob_sha1": "742e084e62c2045fe1530a123ff3ba45eda6cce3"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/libero.md",
+      "bytes": 526,
+      "sha256": "2db4cd885ed4d53016654ef3404c823c07c884e1be55505b5d3ad53bbbfa01d3",
+      "git_blob_sha1": "5d2115aeec013ae47282fbcc65ccfc6d6b3979a2"
+    },
+    {
+      "path": "kdb/ontology/robotics/benchmarks/simpler.md",
+      "bytes": 733,
+      "sha256": "12db66440b58fbf5865ff0c30b792b2350fbb9b388465cd3d7a0cdbd9e92cdfa",
+      "git_blob_sha1": "63278e308e2a6980610404b1b33aefd79836195a"
+    },
+    {
+      "path": "kdb/ontology/robotics/embodiments/aloha.md",
+      "bytes": 490,
+      "sha256": "12e68ab27630525992e821960b45159c9404bac9e0bbc5ac02a4915ad598506b",
+      "git_blob_sha1": "bb3cc2598f46ee76bfa2f51fca34968e36426e01"
+    },
+    {
+      "path": "kdb/ontology/robotics/embodiments/franka-panda.md",
+      "bytes": 701,
+      "sha256": "7e0aa0a76cf5996c78f6368f40bde191479eb41e0c0231622443c861ea1aa542",
+      "git_blob_sha1": "0d272903ca441c42185fb9ecf56c99fefa96ae8e"
+    },
+    {
+      "path": "kdb/ontology/robotics/embodiments/google-robot.md",
+      "bytes": 595,
+      "sha256": "2250c3825fe4953932adf97aa8dcc2928278b054ca8be50b88a6d534cc763a91",
+      "git_blob_sha1": "46514a67277e373396908382ab12b1396b03ee3b"
+    },
+    {
+      "path": "kdb/ontology/robotics/embodiments/widowx-250.md",
+      "bytes": 568,
+      "sha256": "2d4f845c422a54ef1489bd76840968510e86446b3c7bdbb3d215a630cb3c1392",
+      "git_blob_sha1": "c1bee5857b7c07bbb454bad61497659492f182da"
+    },
+    {
+      "path": "kdb/ontology/robotics/index.md",
+      "bytes": 1777,
+      "sha256": "86fda15ae3e6de0956214fca6a2dbf32fba3f4b0c03d0769cf1c56935cfd2faf",
+      "git_blob_sha1": "3c9908af2f85fb5cfcedb0cb8d60fea52849ba02"
+    },
+    {
+      "path": "kdb/ontology/robotics/models/vision-language-action-model.md",
+      "bytes": 696,
+      "sha256": "c54f51b05fc27a2944582d6d183c0502384b854f152761dc832728fd291cb11b",
+      "git_blob_sha1": "642c193b5142bd0cd5b043422aef4d64cfa527df"
+    },
+    {
+      "path": "kdb/ontology/robotics/ontology.md",
+      "bytes": 285,
+      "sha256": "41f87f163f451d99f31f0eece1a5d75958e6262d15cff68d348f49ccdcaa7e36",
+      "git_blob_sha1": "0f404ef9781e2fec850fc1ff04d82b0a513ff9ce"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/background-texture.md",
+      "bytes": 724,
+      "sha256": "65de9766f10e8661a3b3146909f6daff089fd1fd9e554de9de588bce54b446b1",
+      "git_blob_sha1": "1cb52fb1ae574f0cc2fe38167dcd9f07bfc73884"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/camera-viewpoint.md",
+      "bytes": 734,
+      "sha256": "b39de80b9054306c766401c378f3d0da071c0f6fd0b613eb81893205d2c80ec9",
+      "git_blob_sha1": "31ac266b226ce0e80f16ed8dcc028f56c426f4b1"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/language-instruction.md",
+      "bytes": 784,
+      "sha256": "fbb2ac969c74eba6c108fbbce9e868792e22b2c2acdc2e7b6083feb01075b4ed",
+      "git_blob_sha1": "03bddf8d8e43d60fcc0b613729a19a2aea580c24"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/light-conditions.md",
+      "bytes": 743,
+      "sha256": "ca616a583170660048d77d63a33a522ddcdba1e62e64bf3baa28b79b32801d40",
+      "git_blob_sha1": "1eecef8e3079a27a3cd95d017a59f2b6dc35ee78"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/object-layout.md",
+      "bytes": 695,
+      "sha256": "54156b166900a6867ad5f5e467c75faf3ef85e229bfff35274299a7b62724829",
+      "git_blob_sha1": "f8e282c693f0193f0e014540a2a09bd4f28114a0"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/perturbation.md",
+      "bytes": 602,
+      "sha256": "cc4855fc31ba96a0dbba0e3b0443d5851a239bc59012be0dceaaaf69786a4dda",
+      "git_blob_sha1": "557f570f56a167c60c1a31490bdb5eb99875576b"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/robot-initial-state.md",
+      "bytes": 710,
+      "sha256": "6a487c8e6f4ba440240ecdc3e5ab7244fd3e032b0627e025f7afc0e0dbb5ed53",
+      "git_blob_sha1": "52ec838a1959c357f5ffc8fd85cfe7e97bd0ed94"
+    },
+    {
+      "path": "kdb/ontology/robotics/perturbations/sensor-noise.md",
+      "bytes": 701,
+      "sha256": "b0d93f533687838189d79a814f7fa22baf47c35d109c457af6e7378d56907af3",
+      "git_blob_sha1": "4f4b43f2c0d122a09044fdf649d5deb4e505899e"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/articulated-object-manipulation.md",
+      "bytes": 1487,
+      "sha256": "7e39816c86dfbc09ddc525b22f13417b5a566e854862b5a33f1ae2e8b8bc057b",
+      "git_blob_sha1": "0368efe15bb2e1be2daf2ee02a60b5fa48812a60"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/folding.md",
+      "bytes": 621,
+      "sha256": "e268a7954aee7f85594525871c4cd962e0982567845bf8b28f6e29150a20e619",
+      "git_blob_sha1": "cbb3c17c9f2d5c33b22a5ee3a181e657eed71b3d"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/long-horizon-manipulation.md",
+      "bytes": 804,
+      "sha256": "849762e235b01e7b808ac7920e97578daa63b33272d91bc88518670349cc551f",
+      "git_blob_sha1": "140540d59221dc44a6cc659d4334393b3c1530c5"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/manipulation.md",
+      "bytes": 643,
+      "sha256": "11cb59271100041a4ddcd0e4580616ccb41cbdb868707bf99d941cc501eee6e4",
+      "git_blob_sha1": "5ebec6a553a8ffebd6adb31935d91353f3737e0e"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/pick-and-place.md",
+      "bytes": 1202,
+      "sha256": "72baf16e02148638926bbd93300c84820c6fd73179b4b2845ef5b9f11295955b",
+      "git_blob_sha1": "f0e69bce9cb715cecd39551cca7a8edc71d506d2"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/pushing.md",
+      "bytes": 665,
+      "sha256": "0ec405a1ed3246c07cb55b7713044a9adcf591da77828debd73f0bad490f7379",
+      "git_blob_sha1": "1e853ef2f8656e7a554b0b5e5edf6e3b937edfdf"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/stacking.md",
+      "bytes": 630,
+      "sha256": "0d6c3fd4322329b316a68cc0251b0e4204d875ef91adf7df90d0460502bb8178",
+      "git_blob_sha1": "84645a558fb8d41e21250f570c27800af06d132a"
+    },
+    {
+      "path": "kdb/ontology/robotics/tasks/sweeping.md",
+      "bytes": 613,
+      "sha256": "8a8c3a656b603c4eaf2ee37ae968ec7e99cf615cde50ad069a646a2c929e7dd5",
+      "git_blob_sha1": "0b6b7ef96bd5739e870bfd2db4248963903fd555"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/analysis.md",
+      "bytes": 590,
+      "sha256": "f7512862c6a5ccd20a7939626425b567a7e878634d729f045e6a41b0421b5cd6",
+      "git_blob_sha1": "0b1d10548491355364c9d9e96ef6b60ecb7cb73b"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/computation.md",
+      "bytes": 594,
+      "sha256": "d63cf75df9fc4810b1cea1df8b2019f6b5b042d1f694094fb4ca7da87f45b768",
+      "git_blob_sha1": "5f44390f463b2e11b261cd0bc0eca1d653c87d54"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/contested.md",
+      "bytes": 476,
+      "sha256": "dafc5b91f60da1fda84d5411b42e960de7ab48c140f15d798a2c6606f2a1dd33",
+      "git_blob_sha1": "120dd3c497d711a2a64b2ac175d0945edafe6914"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/dataset.md",
+      "bytes": 786,
+      "sha256": "321d0e07f02848faf846f2511cb81031c3be502838196582c7bd67b2ebacfd81",
+      "git_blob_sha1": "fd8bed537b05c95914be72408f463007cca4f552"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/model.md",
+      "bytes": 592,
+      "sha256": "c70425bff7bb7505cb2ca321ce14d95280066b188ac0601363ba586b5d835d7c",
+      "git_blob_sha1": "eb6eaaee2a3c2afdda90373c5265ed2c0381facf"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/paper.md",
+      "bytes": 526,
+      "sha256": "d7e7d8495163f3d05c3ed1d4146c5139b3da2639a57450a16e8c487771acf77d",
+      "git_blob_sha1": "99b670dadfa5d173ca9519d669e08287ca0ddd00"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/result.md",
+      "bytes": 1015,
+      "sha256": "0a6e2db768c8b7ad4957d19bdadcd0abb096cac9615020f817ff052c668dce9e",
+      "git_blob_sha1": "b097d5703d123700435025c3d631ae48629ad976"
+    },
+    {
+      "path": "kdb/ontology/vla/classes/trained-on.md",
+      "bytes": 557,
+      "sha256": "11fde11cf8a8cf3d61d997f558022a7c559fc37018eb091cfe47929a9454d91c",
+      "git_blob_sha1": "ebf6588112ebb70f767e222b46055fb54bf48e3a"
+    },
+    {
+      "path": "kdb/ontology/vla/index.md",
+      "bytes": 1764,
+      "sha256": "06bceb114b2b58da541a459847b178522f3a78612b415061b5aeb5c38853d5eb",
+      "git_blob_sha1": "ecd88881849305cfae61708970a7d50b8ea8de0d"
+    },
+    {
+      "path": "kdb/ontology/vla/ontology.md",
+      "bytes": 375,
+      "sha256": "3f120611bd24f7423e49895bd2f9410cc780e4b1db45209ff512b0d0b95b607c",
+      "git_blob_sha1": "b1414c7991e9e00ec62fc543ad94d19893cb4e07"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/answer.md",
+      "bytes": 207,
+      "sha256": "179a9ccfe4a56763e5561b83bafb585878eace0b7497ca807a2c9bd0c36c26e7",
+      "git_blob_sha1": "d9f4ef066124d0ef9bcdecb7876800c3f9dd69f9"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/arxiv_id.md",
+      "bytes": 233,
+      "sha256": "2ddc09328719cb53c1cdd0f4e690c70940e79fc544d13ae3fdc4e7c8b7db3295",
+      "git_blob_sha1": "af571cf86d930be50c954d1a28c6ed558ced6570"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/benchmark.md",
+      "bytes": 231,
+      "sha256": "8128b07326fae283cba3f258caa273751e6f7d3d8369e7fa83b93f289b5c91b7",
+      "git_blob_sha1": "e374fa260eab12ab2556ea2e9e1bb58284f70be7"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/claim.md",
+      "bytes": 287,
+      "sha256": "ab177c394271f221c8d314d6bb380615208594018eb9c2dad5bec6063d8026f1",
+      "git_blob_sha1": "85e5710d958d78b3706a3db64b523c33290d1ce5"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/code.md",
+      "bytes": 207,
+      "sha256": "d6616991ae3b5f8e3773f728908ceb8c3f0239098d83aec7a61c438fde1de837",
+      "git_blob_sha1": "51ed1b75bf58770f9a6693db6114822c481d1237"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/collection.md",
+      "bytes": 286,
+      "sha256": "a4ef16542aedfda38d724d09c136c48e9cdad35936477097efcbeb833cc03570",
+      "git_blob_sha1": "bbad876ba58857fce2b108cc0729d6b2b4a98c3f"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/dataset.md",
+      "bytes": 202,
+      "sha256": "eecf563320694892d0b225fe5c2dd760061f4133660331da89cfe49dc03f57d0",
+      "git_blob_sha1": "3f93d87903720e7da692b97ae2ad0d33e6283de3"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/disputed_by.md",
+      "bytes": 290,
+      "sha256": "4f7ab35515a0976d8f129d6a53ee792de68f98085de20e50ef3e393e9962c4de",
+      "git_blob_sha1": "770c74b610cac7f58a52dcc6385adedea1f6b63b"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/drew_on.md",
+      "bytes": 211,
+      "sha256": "cbbc6ff8fb91d3bec8804a1fc8dd6eb09b3b90ea16d5bfadeff5087dfc13a543",
+      "git_blob_sha1": "88bb1aa55931a4ac98565f32fe9b26dea73c62a2"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/embodiment.md",
+      "bytes": 229,
+      "sha256": "68cfe3be1a664c7644c3493908bec22c11cc8fb38a5dbbd215b3e09b239bbe35",
+      "git_blob_sha1": "1111ee3f7ee0ba8979daf873c3c53b8037682ef3"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/embodiments.md",
+      "bytes": 238,
+      "sha256": "8e469a0a0a36fe35f9229d51c51820585ec3028419e4b8ed831cb50559b5cdbe",
+      "git_blob_sha1": "6126c1caa5aefb708faebbcffa9d3abcdb352fc5"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/inputs.md",
+      "bytes": 267,
+      "sha256": "8d42955b1a4292cff28ed3abe2eb1ed67ae65f1faa2b40c0c2b521164b816d35",
+      "git_blob_sha1": "91b0ecf4988fa500c7b3e82b5049022e59a155a7"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/media.md",
+      "bytes": 250,
+      "sha256": "effd52c02a1bfc4e80c09bb1284032e44be07ea94ca1c3c3084d56951007455a",
+      "git_blob_sha1": "30e4a0e953c01cb55ec16577e59d906af3ed098a"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/metric.md",
+      "bytes": 236,
+      "sha256": "3abd252b0123450238d1ffd3b86f98d6927bb2e567850f7c29754d6f27484d47",
+      "git_blob_sha1": "2c41faf838d1d7f65ef6ff9bde7233a152b57166"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/modalities.md",
+      "bytes": 266,
+      "sha256": "7ab1a0bfa0b36afe6ead2d34c852463ce2fa0e6c3636f0185e7652b98aa15c5f",
+      "git_blob_sha1": "c9c0eaafdcb7a1094f1ae09717a3aaf2fe854dcd"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/model.md",
+      "bytes": 196,
+      "sha256": "a6d498def30536ae46ef6e0d11a3279066395d0f6ca51f396da1008f28121a20",
+      "git_blob_sha1": "ca7dca917ef7eb207b9974137df0dbd12d37713a"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/model_class.md",
+      "bytes": 239,
+      "sha256": "6812c9d3b3a8c9defcc48aeb0438f0f5b0a539f7b5aaf28331696a2b0f5017a2",
+      "git_blob_sha1": "32efd5d1548abb8aa55e40c52a015d46c49d8724"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/perturbation.md",
+      "bytes": 250,
+      "sha256": "c30776f983826ca0fe326cd7fd45f8348c83b440fb1c81900251bcd5fd0bc545",
+      "git_blob_sha1": "6d37b02117bd893683c46549be9427e170121966"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/question.md",
+      "bytes": 215,
+      "sha256": "ca8df589321e5b0f97f460472e2098f0e384bddddcac2288d1ddf2a50566e276",
+      "git_blob_sha1": "43ff1d273de20162b604f97f200abdf978740cf4"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/role.md",
+      "bytes": 283,
+      "sha256": "304a62bd650f5eddb64e251092cc64e9fed9b3968024b2da571555da00fcd157",
+      "git_blob_sha1": "25e142d480f6302ef15e7a76f93099e0cadba3bb"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/suite.md",
+      "bytes": 236,
+      "sha256": "0751285d95b8d8c6b00a83ea6e2bced6cdd3ec4f20c3e169b40c9fffd983d2c3",
+      "git_blob_sha1": "7dbf0e5da0f295b17845ee9f98648b8f26923ceb"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/task.md",
+      "bytes": 216,
+      "sha256": "cddd54851719d65b10ccd5e3f7352fe9340bfb4095e241bf00ec06ea820ea271",
+      "git_blob_sha1": "170dd2ff19276c2b981a4e424f27039892e37219"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/tasks.md",
+      "bytes": 214,
+      "sha256": "095b3a0d3de11bfea44b0a77d088e2928b605c686e5e9b8ccc43180c9b2b9caf",
+      "git_blob_sha1": "53367bd94ce2f99fc9fde3d3d4e423efdb179950"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/trials.md",
+      "bytes": 227,
+      "sha256": "0e953ed65e8a4b1cb0d461f051f916a77acf184597694b7bf46ea8008ac6ef9a",
+      "git_blob_sha1": "822d130fdd1f42116cf805a3e8882c8de472b95a"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/trials_reported.md",
+      "bytes": 289,
+      "sha256": "471c59fb1e3de6ee52335a47018f5cc77ac356420e2e06674ba8e7beae7afde2",
+      "git_blob_sha1": "8f3ffd8664d3fee4cadc15c5ae9a847a2a090988"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/value.md",
+      "bytes": 227,
+      "sha256": "997f714729947136a12521f6e247b6f8e66d9b4422f2a925ce8091a67a5897cc",
+      "git_blob_sha1": "eca6cabf068c0228ebe92628a0a1b1fa4144d272"
+    },
+    {
+      "path": "kdb/ontology/vla/properties/version.md",
+      "bytes": 224,
+      "sha256": "ff9da24443e790a5d7e99e34c2176f4c4605fbe07eed02ea7938dde9f8256385",
+      "git_blob_sha1": "a09e110403009cd8a5877448f531804a08255812"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/collection/cross-embodiment-pooling.md",
+      "bytes": 777,
+      "sha256": "cfe47f0d654ae9f2d3a8ec20d8b44c4d25268fbff04753123078cb8f99174df5",
+      "git_blob_sha1": "edd3be1ca1ffbb6d4314cf06d38614b2f79444d0"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/collection/scripted-policy.md",
+      "bytes": 806,
+      "sha256": "588ea587f24bd4bfc69e52ec31c1f0c3f63769c0541cf047569f31a67929a2e4",
+      "git_blob_sha1": "87cd7db2fcd7a0b825f7a22d693ca13250aeb8f9"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/collection/simulated-teleoperation.md",
+      "bytes": 848,
+      "sha256": "f4318e7b303db477f01a9bc0dcfa340909fe1dfc6085559dcba5f826dbad545c",
+      "git_blob_sha1": "d885c43ec01d545010a52b5059e599bc090c1bcd"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/collection/teleoperation.md",
+      "bytes": 712,
+      "sha256": "0f1790601ed064809c4c64b614e7b90415db2d0d029439d405cd02f8cc24edf3",
+      "git_blob_sha1": "ad1aadeb7d672b96dcb77d0ba860deca9dda6ebc"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/index.md",
+      "bytes": 583,
+      "sha256": "e147e58630217930f11574a4ea8bac278d1a446f1bbde25e35be9c3fdd17d234",
+      "git_blob_sha1": "9e02132c837428b66c2f704bd8375dc2fe1a985f"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/ontology.md",
+      "bytes": 399,
+      "sha256": "ab32dc2d1eebf09ef532f9ab63da49da26d62b48eedac5b9327616bf01d6c584",
+      "git_blob_sha1": "b664c3a92e135b5cc7fe9952b4a63ca15647cda3"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/roles/cross-embodiment-pretraining.md",
+      "bytes": 770,
+      "sha256": "67ce6ca6e3c062cda493df4564d23e5d1cb1f65eec877cae5762cc329b646805",
+      "git_blob_sha1": "6604623516bb9913891888c64888aadf9faa7934"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/roles/lora-fine-tuning.md",
+      "bytes": 808,
+      "sha256": "20441a412e607b622c7ed28de765a00a4def181dbafd3799dfa25114a5682d73",
+      "git_blob_sha1": "e5883d39d25fbc68e44af82e1983ec1ba1398cce"
+    },
+    {
+      "path": "kdb/ontology/vla-datasets/roles/web-data-co-fine-tuning.md",
+      "bytes": 870,
+      "sha256": "0666c6a6e31780f9afeb0f9e4ad8f56cf7130f2d28424b9cfbad44686bf03af1",
+      "git_blob_sha1": "e69b331f84ccdb8c126e619564260132677211bf"
+    },
+    {
+      "path": "kdb/papers/2112.03227.pdf",
+      "bytes": 2092247,
+      "sha256": "c8ad4741782fa8fb773377fbf61b8772b86574f255599a229d3f6ad4d878c60e",
+      "git_blob_sha1": "855b30a2d0de8d6238bae9d5e9832ce4e63fdd5b"
+    },
+    {
+      "path": "kdb/papers/2212.06817.pdf",
+      "bytes": 14672588,
+      "sha256": "81efe669c8fa50ffc7097886dc78a442fa7a8f7f2451684b93069cb9fbeda767",
+      "git_blob_sha1": "43f9d239ed0fe5491be522bae48083045bfb7460"
+    },
+    {
+      "path": "kdb/papers/2303.04137.pdf",
+      "bytes": 6192199,
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f",
+      "git_blob_sha1": "a3277433883f838528b3aca892d3c06f08161a5d"
+    },
+    {
+      "path": "kdb/papers/2304.13705.pdf",
+      "bytes": 5353485,
+      "sha256": "2e2fe25860f5f9cee9e655a2714e9f2264a7a5078bcd267c16d3f39af461345a",
+      "git_blob_sha1": "ef40f124fecb7aee1dfa9b94d4c4dfe5d3005592"
+    },
+    {
+      "path": "kdb/papers/2306.03310.pdf",
+      "bytes": 37420885,
+      "sha256": "ff7d943e2eb37760df684f3ae2931a5a35ef8ea465bd387e62afe49507b8e414",
+      "git_blob_sha1": "ab9df6103cf64aab20e8a06f3f7589fd26fc4fa6"
+    },
+    {
+      "path": "kdb/papers/2307.15818.pdf",
+      "bytes": 15668163,
+      "sha256": "0a62dc36bbbfdea232ad45a0ab75c82e9cf535b55333ff22c02d5da1897ccac3",
+      "git_blob_sha1": "b155c3b9af43640c84df0b1bc74558db636f57bf"
+    },
+    {
+      "path": "kdb/papers/2308.12952.pdf",
+      "bytes": 3258884,
+      "sha256": "aa5fdac48bf9122b22f88150d45575cb0685f2a2f761ca6fc570be743022819b",
+      "git_blob_sha1": "cc98ee8868a72272c957a3cfb2b1d0b55c036532"
+    },
+    {
+      "path": "kdb/papers/2310.08864.pdf",
+      "bytes": 4011306,
+      "sha256": "13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246",
+      "git_blob_sha1": "1a7fe3c5c2af726eff6bbef5a0d0ca0e657483e2"
+    },
+    {
+      "path": "kdb/papers/2403.12945.pdf",
+      "bytes": 9707714,
+      "sha256": "9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07",
+      "git_blob_sha1": "5128d32246e0fe10c3ea87fdcd2f7fb679f5e2e9"
+    },
+    {
+      "path": "kdb/papers/2405.05941.pdf",
+      "bytes": 10090162,
+      "sha256": "6a9481f3c0fc43fa6736e5f5fc8ddb72ebf05aad7dbd0ff31721e4d6bffec9e5",
+      "git_blob_sha1": "58765633b6605953f40ab9453675d7bd57c0fefc"
+    },
+    {
+      "path": "kdb/papers/2405.12213.pdf",
+      "bytes": 3675649,
+      "sha256": "73bff297cfafe523319162124e6b7f96919c0930e0a380f307255c4c7464ac93",
+      "git_blob_sha1": "19ec9bf613a36c3cae919f6bd487b5673351469d"
+    },
+    {
+      "path": "kdb/papers/2406.09246.pdf",
+      "bytes": 13240309,
+      "sha256": "353c37df34458f12f969b14dfd8b77175b727b9cddea7bb891759beddeefe1be",
+      "git_blob_sha1": "d06f2fb34698a60fffc58c34ff8c8bb645c271a9"
+    },
+    {
+      "path": "kdb/papers/2409.12514.pdf",
+      "bytes": 4781062,
+      "sha256": "57a8d723e8ec76f8c6fee0e74944b8f7308b87cabe6bd327050ae9ebb4a9753f",
+      "git_blob_sha1": "973053cb058bd7cf59bbdce011b0e80729c8e008"
+    },
+    {
+      "path": "kdb/papers/2410.07864.pdf",
+      "bytes": 9699239,
+      "sha256": "fabfa885b63f2d68b8e7868549563c346d4323a596d24ee3e43d0a62b4ef9667",
+      "git_blob_sha1": "4729795c06737cf2482761b63d9448b93fc6b2f1"
+    },
+    {
+      "path": "kdb/papers/2410.24164.pdf",
+      "bytes": 7893845,
+      "sha256": "fbdfba56258bdbd220207ba63410c6c943e43a73e97a7a5a47ca0bc74204f821",
+      "git_blob_sha1": "0a076bc54afd0414453cfced84264b3bdf3d5885"
+    },
+    {
+      "path": "kdb/papers/2411.19650.pdf",
+      "bytes": 15005828,
+      "sha256": "49c16f57e5779451590d9ac912a23b63a242a3600068f6bacaffd281b357b21f",
+      "git_blob_sha1": "25a36662313c76c02b4f9295be11bd346b5e1672"
+    },
+    {
+      "path": "kdb/papers/2412.10345.pdf",
+      "bytes": 5716864,
+      "sha256": "cdf472fba7149b90b14b6a7345e0e6bb172d901827061a9012b8dadcef882c3d",
+      "git_blob_sha1": "1cbefe7fe482d3c1e39a27317b868ce2cd0eac01"
+    },
+    {
+      "path": "kdb/papers/2412.14058.pdf",
+      "bytes": 44633425,
+      "sha256": "8c9c4f9d1cd78b5c6f106f5e81f47119bb3de1ddfda31e96dc6ada7d10ea5041",
+      "git_blob_sha1": "f0548399246880a263068641c4d3359b0bec5c15"
+    },
+    {
+      "path": "kdb/papers/2501.09747.pdf",
+      "bytes": 7468382,
+      "sha256": "3739b31f5fecdde371509ff5bb13619979734e894a255a9b264253f4cc53934a",
+      "git_blob_sha1": "ef3cf36f193f8a0070fc645ddf8d98972eaf54c9"
+    },
+    {
+      "path": "kdb/papers/2501.15830.pdf",
+      "bytes": 9730187,
+      "sha256": "d63e7346ca0f74282a9a575c05ea025318d40c72883874a2de1841a90d0e791e",
+      "git_blob_sha1": "42b7f228988e8d9b2a23c1099713cb1f8341cc62"
+    },
+    {
+      "path": "kdb/papers/2502.19645.pdf",
+      "bytes": 26994977,
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596",
+      "git_blob_sha1": "25eda40d7a321af1354fae1da4c5a3e43a181b24"
+    },
+    {
+      "path": "kdb/papers/2503.14734.pdf",
+      "bytes": 21021950,
+      "sha256": "76e38cf679637b816b16edf7170340883dd09175bf334aeeaed49392777731b9",
+      "git_blob_sha1": "d68105a4ae1d70f0bc6e88829e605c41a2d8e4ee"
+    },
+    {
+      "path": "kdb/papers/2503.19757.pdf",
+      "bytes": 6898455,
+      "sha256": "6dc751b9a26e75b6b3474c66efc27c19cc50c7e9a73800eab842457736279fdd",
+      "git_blob_sha1": "f8e05f28561c4d7961ea222012a6b0f9370e6238"
+    },
+    {
+      "path": "kdb/papers/2503.22020.pdf",
+      "bytes": 10164616,
+      "sha256": "20081e8c7efca4e4bf7f8d6e83ee69793a30961b5069975c0980dddb2cf211f0",
+      "git_blob_sha1": "abc77fa2fe111c078b9f3f6a3d67338775b46cfd"
+    },
+    {
+      "path": "kdb/papers/2504.16054.pdf",
+      "bytes": 16213397,
+      "sha256": "6a1029fd8ab6944b74cf22f5e5d30e60bc15699d964b2900af799b807a34b64c",
+      "git_blob_sha1": "622e35cea4b59826f7ec3cee16e373fb9f7f711e"
+    },
+    {
+      "path": "kdb/papers/2504.19854.pdf",
+      "bytes": 6197904,
+      "sha256": "0e0b5466b1cdea7ef69866522192b8c0757cd3f8eda5d604b01a7b960aadd0a8",
+      "git_blob_sha1": "78c094d478b68124f0a9e2781fd28ac52dcd5768"
+    },
+    {
+      "path": "kdb/papers/2505.06111.pdf",
+      "bytes": 5615232,
+      "sha256": "1b8551db322a0e31514601d9d84879f85a5c391e4911e40752ea9df7567196f5",
+      "git_blob_sha1": "9f1e9adedbb33c045f90e895dba6bab508ecd260"
+    },
+    {
+      "path": "kdb/papers/2505.19789.pdf",
+      "bytes": 12642573,
+      "sha256": "2dc2c73ab51cf2a97f6e3223cf5dd229632afd599a38a9b515f39d46c2e411a9",
+      "git_blob_sha1": "4642882d8795d97743f954d040f30d3a001f996e"
+    },
+    {
+      "path": "kdb/papers/2506.01844.pdf",
+      "bytes": 8921356,
+      "sha256": "cb1bb9a8f824187fcdc32af8c290214487c524f139a3c2def1c6d97adb1fa40c",
+      "git_blob_sha1": "7aac37782f38b8b4fc75264c9cccb9848b107241"
+    },
+    {
+      "path": "kdb/papers/2509.09674.pdf",
+      "bytes": 1423807,
+      "sha256": "c3f9c608ba58bb274dc6d093e78836603edfe3475278be19ff96b91b0654a3e5",
+      "git_blob_sha1": "af3a7569c86b4233081e141c3764f125d677a443"
+    },
+    {
+      "path": "kdb/papers/2510.13626.pdf",
+      "bytes": 6947607,
+      "sha256": "661de08e0ed1bb4bb4774177cac9fafa94f06b5385fa2f4107a1927b9a4aada7",
+      "git_blob_sha1": "fff7088d4f992f45209d26a8cd76227251dd6bbb"
+    },
+    {
+      "path": "kdb.toml.example",
+      "bytes": 264,
+      "sha256": "d5fc8330cbb2d4b341b09ef8bb7ebbb20f9bd051ce70a51c3ff48483c81197bd",
+      "git_blob_sha1": "ee19920caffb2b5f1a3ef86c129a7759311c6b75"
+    },
+    {
+      "path": "lake-export/lake-export.zip.part001",
+      "bytes": 47185920,
+      "sha256": "594733ec57c0f2219a909b3fa680b8bf7a0528144d037c8e6e2b8e150dec5bf1",
+      "git_blob_sha1": "8d5a6a383f68564420633fb9367930093a79284c"
+    },
+    {
+      "path": "lake-export/lake-export.zip.part002",
+      "bytes": 47185920,
+      "sha256": "58d8492ff827bc52aa4184669204decfd31a2a2a2a355f1de16bad5d46f26a5a",
+      "git_blob_sha1": "1b5571844dc8244b4178c7f845e2730e1e7b8b07"
+    },
+    {
+      "path": "lake-export/lake-export.zip.part003",
+      "bytes": 47185920,
+      "sha256": "dcdc805f3818ec3f4bb6c32f8fd21c3f1f50e52f1a04736f9f7f6272a83cb8fb",
+      "git_blob_sha1": "50dd83a4e55331101d52d032b3cd1e40cb89cbb6"
+    },
+    {
+      "path": "lake-export/lake-export.zip.part004",
+      "bytes": 47185920,
+      "sha256": "faca136eb4661d0ed53a17c9dfc7733a8a403ee56a56df82fce03d44b61017d5",
+      "git_blob_sha1": "75e97cb343b930871ee5b4ca3938fe16a8f322c4"
+    },
+    {
+      "path": "lake-export/lake-export.zip.part005",
+      "bytes": 13931795,
+      "sha256": "7d3bd66a6f3f0787224e0508261a3a90f7bba56bd18a2339e26bf7b3b42f3294",
+      "git_blob_sha1": "f9d7cf6224fdc5cfbb77f7322546b61efa3a4b82"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5774,
+      "sha256": "848876d2b0faed6a487ae62c4b1a3d384615d04748fa9c4ab05e72bfe281372c",
+      "git_blob_sha1": "75e7a4e71f68cb873c7ac27fecb04ebcd16d06ab"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 10985,
+      "sha256": "4d6cef0660f67f9d5509fc93b8f9d6d702ea7b85fb012ce68325076a7997899c",
+      "git_blob_sha1": "38728e301065fdff490f15dba212ab6bb976b57f"
+    }
+  ],
+  "payload_file_count": 244,
+  "payload_bytes": 772588290,
+  "archive_sha256": "421e9a1f3a89eae97ca3e5fd06541d217e801834d8544b2187b3de38f076e6c1",
+  "archive_bytes": 202675475,
+  "secret_scan_text_files": 189,
+  "secret_scan_hits": 0
+}
